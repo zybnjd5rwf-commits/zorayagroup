@@ -308,3 +308,32 @@ These live settings require explicit approval before any changes are made. The p
 - Authenticated browser inspection remains blocked by the existing Cloudflare Access gate. The preview hostname could not be opened by the unauthenticated web fetch, and the active container could not resolve public hostnames. Therefore rendered desktop/mobile layout, live navigation and WhatsApp/contact click-through, exact HTTP status codes and the www/apex redirect behaviour remain unverified. An HTTP apex request did resolve to the HTTPS apex page in the web fetch, but its redirect status was not exposed. The www URL was not accessible through that fetch.
 
 - Next steps: obtain the missing recovered website ZIP for a true archive comparison; establish a binary-capable route to add the untouched original PNG if it is required in the repository; and obtain an authenticated preview-review session for desktop/mobile and live contact-link checks. Do not merge or publish until the user explicitly approves the preview.
+
+
+## Restoration update — 29 November 2026
+
+### Preview-only website update
+- Expanded `apartment-projects.html` to describe complete apartment buildings, residential towers and multi-unit developments across the UAE and Qatar.
+- Added a dedicated Project Scale section covering building-wide supply, repeatable specifications and finishes, shared areas, and phased delivery by building, floor or handover stage.
+- Updated the page title description metadata, hero heading and introduction while preserving the existing materials, 3D presentation, quality, sourcing and delivery content.
+- Preview code commit: `5fdf86e18df38b0b1c87216f08a9c9a4b406eddf`.
+
+### Source and asset verification
+- The exact approved Library artwork `Zoraya Group Luxury Marble Logo(1).png` was retrieved and visually inspected. It is a 1536 × 1024 PNG. The original remains in the Library and was not altered.
+- The repository still contains `images/zoraya-logo.webp`, a small 180 × 120 web-delivery rendering, plus the existing Z monogram favicon assets. The original high-resolution PNG has not been added to the repository; do not describe the repository copy as the original source file.
+- The requested recovered website archive `/mnt/data/files/Zoraya-Group-Website-Updated.zip` was not present in the active workspace during this audit. The Library ZIP inventory contains `ZORAYA_Palace_Website_Images_4.zip` and its duplicate, not the requested website archive.
+- The separate Palace image archive contains four JPEGs: `palace-dining-room.jpeg`, `palace-living-room.jpeg`, `palace-master-living.jpeg`, and `palace-staircase.jpeg`. They are visualisation-style interiors and are not being labelled as completed-site photography. Historical notes from 17 November say the recovered website ZIP was previously inspected as an earlier two-page version, but that comparison could not be repeated without the file.
+
+### Static source audit
+- All twelve HTML pages have a page title, meta description, canonical URL, viewport declaration, preview-only `noindex,nofollow` directive and exactly one H1.
+- All image tags have alt text. All local page links, fragments, favicon references and five repository image paths resolve within the preview branch.
+- WhatsApp and email links are present across all twelve pages; the Contact page also has a telephone link.
+- No Google Tag Manager, gtag or Google Analytics script references were found in the twelve preview HTML pages.
+- `robots.txt` disallows crawling, and `sitemap.xml` contains twelve page URLs. These are preview protections and must be reviewed before any production release.
+- These are static source checks only. They do not establish visual browser rendering, real-device mobile layout or successful live contact-link click-through.
+
+### Deployment and branch status
+- The Cloudflare Pages preview deployment for code commit `5fdf86e18df38b0b1c87216f08a9c9a4b406eddf` completed all stages successfully. Preview alias remains `https://website-restoration-preview.zorayagroup-site.pages.dev`.
+- The preview branch was 163 commits ahead and 44 behind `main` at the start of this audit. It remains divergent; do not merge or rebase wholesale.
+- Read-only Cloudflare inspection showed the current production deployment on `main` as `73dd6779-3747-4b42-833f-f9164b60d9ae`, sourced from commit `b761a5b680046e10c4f98615e3d0e1f13d1fd51d`. No production branch, deployment, DNS, SSL/TLS, Access, security or redirect settings were changed in this restoration run.
+- The preview alias and its deployment URL could not be opened through unauthenticated browser inspection. Desktop/mobile visual review, live WhatsApp/email/telephone click-through, and exact HTTP/HTTPS/www/apex redirect behavior remain unverified.
