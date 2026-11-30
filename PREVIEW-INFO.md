@@ -349,7 +349,7 @@ These live settings require explicit approval before any changes are made. The p
 ### Cloudflare Pages read-only verification
 - Pages project: `zorayagroup-site`; production branch: `main`.
 - Preview deployment setting is `custom`, with `website-restoration-preview` as the only included preview branch. Production deployments remain enabled for `main`. No Cloudflare project settings were changed.
-- Latest preview deployment: `7d1750c2-f955-4b1b-8677-ff22b15517cc`, environment `preview`, source commit `6082f1d3a926dca1846e15158d19b56fb22c0a40`. Queued, initialize, clone, build and deploy stages all report success. Alias: `https://website-restoration-preview.zorayagroup-site.pages.dev`.
+- Preview deployment for source commit `6082f1d3a926dca1846e15158d19b56fb22c0a40`: `7d1750c2-f955-4b1b-8677-ff22b15517cc` (all stages successful). The 30 November audit record commit `c618ac8a87e788ef645a4bcd19a7a05cf182e7f9` deployed as `302edc77-a0b9-47dc-92e3-a9eaf444a080` (all stages successful). The portfolio attribution alt-text commit `846deca5ff0678ff2130266b5cb775c4c33726df` deployed as `feae0a78-d10d-4944-a07e-b443e2679549` (all stages successful). Preview alias: `https://website-restoration-preview.zorayagroup-site.pages.dev`.
 - Latest production deployment: `73dd6779-3747-4b42-833f-f9164b60d9ae`, environment `production`, source commit `b761a5b680046e10c4f98615e3d0e1f13d1fd51d`. This is existing production state and was not changed in this run.
 
 ### Approved logo source and repository asset
@@ -373,3 +373,13 @@ These live settings require explicit approval before any changes are made. The p
 - A browser open of `http://zorayagroup.com` resolved to `https://zorayagroup.com/`; the exact HTTP status code was not exposed. The www hostname and preview deployment could not be opened by unauthenticated browser inspection.
 - Desktop rendering, real-device mobile rendering, live WhatsApp/email/telephone click-through, exact redirect status codes and www/apex redirect behavior remain unverified.
 - No production files, production deployment, DNS, SSL/TLS, Access, security, redirect settings, or public profiles were changed.
+
+
+### Portfolio accessibility refinement — 30 November 2026
+- Updated only `completed-projects.html` to make the four project image alt descriptions state project attribution and image provenance more clearly:
+  - Luxury Palace — joint-project interior visualisation reference, not completed-site photography.
+  - Dubai Hills — joint-project still from supplied project video; Blanc watermark remains visible.
+  - Palm Jumeirah Villa — exterior photograph supplied by ZORAYA Group for a ZORAYA project.
+  - Palm Jumeirah Majlis — joint-project 3D visualisation reference, not completed-site photography.
+- No image bytes, visual appearance, watermark, project ownership or visible card copy were changed.
+- Preview-only code commit: `846deca5ff0678ff2130266b5cb775c4c33726df`; Cloudflare preview deployment `feae0a78-d10d-4944-a07e-b443e2679549` completed all stages successfully.
