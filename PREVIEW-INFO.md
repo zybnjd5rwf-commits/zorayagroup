@@ -337,3 +337,39 @@ These live settings require explicit approval before any changes are made. The p
 - The preview branch was 163 commits ahead and 44 behind `main` at the start of this audit. It remains divergent; do not merge or rebase wholesale.
 - Read-only Cloudflare inspection showed the current production deployment on `main` as `73dd6779-3747-4b42-833f-f9164b60d9ae`, sourced from commit `b761a5b680046e10c4f98615e3d0e1f13d1fd51d`. No production branch, deployment, DNS, SSL/TLS, Access, security or redirect settings were changed in this restoration run.
 - The preview alias and its deployment URL could not be opened through unauthenticated browser inspection. Desktop/mobile visual review, live WhatsApp/email/telephone click-through, and exact HTTP/HTTPS/www/apex redirect behavior remain unverified.
+
+
+## Restoration update — 30 November 2026
+
+### Repository and branch comparison
+- Read-only GitHub inspection confirms `website-restoration-preview` HEAD `6082f1d3a926dca1846e15158d19b56fb22c0a40` and `main` HEAD `b761a5b680046e10c4f98615e3d0e1f13d1fd51d`.
+- The branches are divergent: preview is 165 commits ahead and 44 behind main as of this audit. No merge, rebase, or production-branch change was performed.
+- The preview contains fuller UAE operating-base and UAE/Qatar positioning, the approved tagline, founder travel/site-visit wording, the independent specialist network disclosure, a more detailed service scope, post-installation cleaning arrangements where agreed, and the expanded project attribution. Main-only changes were reviewed but not copied wholesale.
+
+### Cloudflare Pages read-only verification
+- Pages project: `zorayagroup-site`; production branch: `main`.
+- Preview deployment setting is `custom`, with `website-restoration-preview` as the only included preview branch. Production deployments remain enabled for `main`. No Cloudflare project settings were changed.
+- Latest preview deployment: `7d1750c2-f955-4b1b-8677-ff22b15517cc`, environment `preview`, source commit `6082f1d3a926dca1846e15158d19b56fb22c0a40`. Queued, initialize, clone, build and deploy stages all report success. Alias: `https://website-restoration-preview.zorayagroup-site.pages.dev`.
+- Latest production deployment: `73dd6779-3747-4b42-833f-f9164b60d9ae`, environment `production`, source commit `b761a5b680046e10c4f98615e3d0e1f13d1fd51d`. This is existing production state and was not changed in this run.
+
+### Approved logo source and repository asset
+- Retrieved and visually inspected the Library file `Zoraya Group Luxury Marble Logo(1).png`: PNG, 1536 × 1024, 3,025,511 bytes; SHA-256 `fb1a26cf5a3d427f589544e468fb0c8924c187bcbd1b0d60b7c2be27cade18c8`.
+- The original remains unmodified in the Library. The preview repository currently references `images/zoraya-logo.webp` (180 × 120; 1,872 bytes), which visually appears to be a small web-delivery rendering of the same composition but is not the original PNG. The original PNG was not added to GitHub because the available repository write route accepts text/base64 payloads but does not provide a direct binary-file transfer from the materialized Library path. Do not claim the repository contains the original PNG or replace it with a recreated asset.
+
+### Recovered website archive
+- `/mnt/data/files/Zoraya-Group-Website-Updated.zip` is not present in the active container.
+- The Library ZIP inventory contains only `ZORAYA_Palace_Website_Images_4.zip` and its duplicate, not the requested recovered website archive. The four-image Palace archive is a separate asset collection and was not treated as a website backup. A fresh ZIP-to-branch comparison remains blocked.
+
+### Content, attribution and static source checks
+- Audited all 12 preview HTML pages. Each has a title, meta description, canonical URL, one H1, a viewport declaration, responsive CSS, the approved tagline, header logo reference, favicon reference and image alt text. No missing local page/image references were found in the source audit.
+- WhatsApp and email links are present across all 12 pages; the Contact page also includes a telephone link. URL presence and syntax were checked, but actual browser click-through was not verified.
+- The six primary pages retain furniture sourcing and supply, custom furniture, manufacturing coordination, quality inspection, export/container coordination, project coordination and installation arrangements. The Services page also describes 3D presentation coordination and post-installation cleaning through independent providers where agreed.
+- Home and About explicitly describe MD Interior Design & Trading as an independent business, not owned by or part of ZORAYA GROUP. Responsibilities and commercial scopes are separately agreed.
+- Portfolio labels reviewed: Luxury Palace — joint project, visualisation reference only; Dubai Hills — joint project, supplied project-video still with Blanc watermark visible; Palm Jumeirah Villa — ZORAYA project, supplied exterior photograph; Palm Jumeirah Majlis — joint project, 3D visualisation reference only. Visualisation references are not represented as completed-site photography.
+- Preview HTML uses `noindex,nofollow`; `robots.txt` disallows crawling and the sitemap lists the preview pages. These are intentional preview controls and must be reviewed before any approved public launch.
+
+### HTTPS, redirects and browser-test limitations
+- Read-only Cloudflare zone settings: Always Use HTTPS `on`; Automatic HTTPS Rewrites `on`; SSL mode `full`; minimum TLS `1.2`. No Page Rules were returned; the listed rulesets were Cloudflare-managed rulesets, not custom redirect rulesets.
+- A browser open of `http://zorayagroup.com` resolved to `https://zorayagroup.com/`; the exact HTTP status code was not exposed. The www hostname and preview deployment could not be opened by unauthenticated browser inspection.
+- Desktop rendering, real-device mobile rendering, live WhatsApp/email/telephone click-through, exact redirect status codes and www/apex redirect behavior remain unverified.
+- No production files, production deployment, DNS, SSL/TLS, Access, security, redirect settings, or public profiles were changed.
