@@ -383,3 +383,11 @@ These live settings require explicit approval before any changes are made. The p
   - Palm Jumeirah Majlis — joint-project 3D visualisation reference, not completed-site photography.
 - No image bytes, visual appearance, watermark, project ownership or visible card copy were changed.
 - Preview-only code commit: `846deca5ff0678ff2130266b5cb775c4c33726df`; Cloudflare preview deployment `feae0a78-d10d-4944-a07e-b443e2679549` completed all stages successfully.
+
+
+## Website video addition — 30 November 2026
+
+- Embedded the ZORAYA GROUP palace concept YouTube Short (video ID: r0m1LkIzZx8) on the homepage and Palaces page using the privacy-enhanced YouTube embed host.
+- Added responsive 16:9 video framing and descriptive iframe title text.
+- Added a clear disclosure that the film is a concept visualisation and is not presented as a completed ZORAYA GROUP project.
+- Changes are confined to the `website-restoration-preview` branch. Production branch and live website remain unchanged.
