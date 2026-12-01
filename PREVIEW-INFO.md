@@ -430,3 +430,41 @@ These live settings require explicit approval before any changes are made. The p
 - The private preview could not be opened by the available unauthenticated browser inspection. Actual desktop/mobile rendering, image loading in a browser, navigation click-through and WhatsApp/email/telephone click-through remain unverified.
 - The original website ZIP comparison remains blocked by the missing archive. The original PNG is accessible but not yet present as a repository asset.
 - Production files, production deployment, DNS, SSL/TLS, Access, security and redirect settings, and public profiles were not changed.
+
+
+---
+
+## 1 December 2026 — Responsive navigation and verification update
+
+### Preview-only changes
+- Added an accessible responsive primary-navigation menu to all 13 HTML pages.
+- The menu button exposes `aria-controls` and `aria-expanded`; Escape closes the menu, selecting a link closes it, and resizing above the mobile/tablet breakpoint resets it.
+- Progressive enhancement is retained: without JavaScript, the navigation remains visible.
+- Breakpoint: 950px. Desktop navigation remains visible above the breakpoint.
+
+### Verification performed
+- Static source audit completed on all 13 HTML pages.
+- Each page has one primary navigation element, one matching `site-navigation` ID, one menu button, and the shared script.
+- JavaScript syntax parsed successfully on all 13 pages.
+- The six principal pages retain unique titles, descriptions, one H1, canonical URLs, the approved tagline, and temporary noindex metadata.
+- Service-page copy includes furniture sourcing and supply, custom furniture, manufacturing coordination, quality inspection, export/container coordination, project coordination, and installation arrangements.
+- About-page wording identifies MD Interior Design & Trading as an independent business, not owned by or part of ZORAYA GROUP.
+- Project page labels remain explicit: Luxury Palace (joint project/visualisation reference), Dubai Hills (joint project/supplied still with Blanc watermark), Palm Jumeirah Villa (ZORAYA project), and Palm Jumeirah Majlis (joint project/3D visualisation reference).
+- No Google Analytics or Google Tag Manager script was found in the preview HTML pages.
+
+### Latest deployment and branch state
+- Preview branch: `website-restoration-preview`
+- Latest preview commit: `9428f190fa9d57ca781b742c57492014ee0ba9a8`
+- Cloudflare preview deployment: `3f39b852-c8ca-4b4b-9674-c160be3d641b`
+- Cloudflare reports the preview deployment stage as successful.
+- At the time of this audit, the preview branch was 206 commits ahead and 95 behind `main`. The branches are diverged; no merge or rebase was performed.
+
+### Assets and blockers
+- The requested recovered archive `/mnt/data/files/Zoraya-Group-Website-Updated.zip` was not present in the active container. The Library ZIP inventory contained only the two Palace-image archives, not the recovered website archive. No archive comparison is claimed.
+- The exact approved artwork `Zoraya Group Luxury Marble Logo(1).png` was found in the Library and materialized for inspection: 1536 × 1024 RGBA PNG, 3,025,511 bytes. The original file was not modified.
+- The repository currently uses `images/zoraya-logo.webp`, a 180 × 120 WebP that visually corresponds to the original but is a small derivative. The original PNG has not yet been uploaded to the repository because the available GitHub file-writing route does not accept a local binary path. No replacement or recreated logo was used.
+- Cloudflare Access prevented authenticated browser inspection of the preview. Actual rendered desktop/mobile review and live contact-link click-through remain unverified; the checks above are source-level only.
+- Read-only Cloudflare inspection found both apex and www Pages custom domains active, with both DNS CNAMEs pointing to the Pages project. Always Use HTTPS and Automatic HTTPS Rewrites were on. Exact www/apex redirect response codes and destination behavior remain unverified.
+
+### Production protection
+- No changes were made to `main`, the production deployment, production DNS, SSL/TLS, security, Access, redirect settings, or public company/social profiles.
