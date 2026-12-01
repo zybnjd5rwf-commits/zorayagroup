@@ -25,12 +25,13 @@ All HTML pages use `noindex,nofollow`; this branch's `robots.txt` disallows craw
 - Palaces
 - Villas
 - Apartment Projects
+- Materials & Finishes
 - Office Projects
 - Selected Projects
 - Hotel Transformation insight
 - Contact
 
-The homepage links to the five sector pages. The sitemap includes all twelve HTML pages.
+The sitemap includes all thirteen HTML pages.
 
 ## Brand and project assets
 
@@ -391,3 +392,41 @@ These live settings require explicit approval before any changes are made. The p
 - Added responsive 16:9 video framing and descriptive iframe title text.
 - Added a clear disclosure that the film is a concept visualisation and is not presented as a completed ZORAYA GROUP project.
 - Changes are confined to the `website-restoration-preview` branch. Production branch and live website remain unchanged.
+
+
+## Restoration update — 1 December 2026
+
+### Branch and deployment baseline
+- The preview branch head before this update was `3d56c3f1508eeccc0856103c4f635b3550cfb614`; the current `main` head was `8d22e2e8addb1a7e2dd3207dda514365a5cf937a`.
+- GitHub reports the branches as diverged: `website-restoration-preview` is 203 commits ahead and 95 behind `main`. No merge, rebase or production cherry-pick was performed.
+- The Cloudflare Pages project remains connected to GitHub with `main` as the production branch and `website-restoration-preview` enabled for preview deployments. No Cloudflare project, DNS, SSL/TLS, Access, security or redirect settings were changed.
+- The latest successful deployment previously found for this branch was `a97e691b` (commit `9099a7f17193dece9d3997f94067aa6ca2c6aed7`, 30 November). The current branch head had not yet received a completed deployment. This commit is intended to trigger a fresh preview build.
+- The newest preview deployment overall belongs to the separate `website-finish-private-preview` branch; it is not being used as the restoration review target.
+- The latest production deployment is `3d5abdc0`, from `main` commit `8d22e2e8addb1a7e2dd3207dda514365a5cf937a`; it was not changed by this restoration work.
+
+### Navigation and mobile source refinement
+- A 13-page source audit found duplicated `Apartment Projects` and `Materials & Finishes` links in the primary navigation on ten pages. The duplicate entries were removed from those ten pages.
+- Increased the small-screen primary navigation font from 9px to 11px, with a slightly wider gap, on eleven pages that used the 9px rule. The About and Hotel Transformation pages use separate responsive header rules and were left unchanged.
+- The updated navigation was rechecked for repeated label/URL pairs; none remain in the audited pages.
+
+### Current 13-page static audit
+- All thirteen HTML pages have a title, meta description, canonical URL, preview-only `noindex,nofollow`, exactly one H1, the approved tagline, responsive CSS and image alt text for each image.
+- The sitemap contains thirteen URLs, matching the thirteen HTML pages. `robots.txt` remains `Disallow: /` for the private preview.
+- WhatsApp and email destinations are present on all thirteen pages; the Contact page also has a telephone link. These are source-presence checks only, not live click-through tests.
+- No Google Tag Manager, gtag or Google Analytics script references were found in the preview HTML.
+- The MD wording on Home, About and Services explicitly identifies MD Interior Design & Trading as an independent company, not owned by or part of ZORAYA GROUP. Project descriptions retain the distinctions between ZORAYA work, joint projects and visualisation references.
+- The service descriptions cover furniture sourcing and supply, custom furniture, manufacturing coordination, quality inspection, export/container coordination, project coordination, installation arrangements and delivery planning within agreed written scopes.
+
+### Original logo and recovered archive
+- The exact user-approved `Zoraya Group Luxury Marble Logo(1).png` was located in the Library, materialised for inspection and visually checked. It is 1536 × 1024 pixels and 3,025,511 bytes. The original file was not modified.
+- The repository still uses the existing `images/zoraya-logo.webp` delivery copy (1,872 bytes). The original PNG has not been uploaded into the repository because the available GitHub write route accepts text/base64 payloads but the current binary handoff cannot transfer this 3 MB original safely. No substitute logo was created.
+- The requested `/mnt/data/files/Zoraya-Group-Website-Updated.zip` is not present in the active workspace. The current Library inventory contains the separate Palace image archive and its duplicate, not the recovered website ZIP. The historical 17 November note records an earlier inspection, but that comparison could not be independently repeated in this run.
+
+### Read-only domain and redirect findings
+- Cloudflare Pages lists both `zorayagroup.com` and `www.zorayagroup.com` as active custom domains. Both proxied CNAME records point to `zorayagroup-site.pages.dev`.
+- `Always Use HTTPS` and `Automatic HTTPS Rewrites` are on; SSL mode is Full. No active Page Rules were returned, and no `http_request_dynamic_redirect` entrypoint ruleset exists. No www-to-apex or apex-to-www redirect rule was found. The exact HTTP response status and browser redirect chain could not be measured in this run.
+
+### Still unverified
+- The private preview could not be opened by the available unauthenticated browser inspection. Actual desktop/mobile rendering, image loading in a browser, navigation click-through and WhatsApp/email/telephone click-through remain unverified.
+- The original website ZIP comparison remains blocked by the missing archive. The original PNG is accessible but not yet present as a repository asset.
+- Production files, production deployment, DNS, SSL/TLS, Access, security and redirect settings, and public profiles were not changed.
