@@ -48,7 +48,26 @@
 @media(max-width:620px){.hero-proof{font-size:9px}.process-intro .steps{grid-template-columns:1fr}.process-intro .step{min-height:0}}
 a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}nav a{transition:color .2s ease}img{max-width:100%}
 .logo{display:flex;align-items:center;letter-spacing:0;padding:0}.logo img{display:block;width:132px;height:auto;max-height:74px;object-fit:contain}.logo span,.logo .brand-main{display:none}
-.video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#171816;overflow:hidden}.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.video-note{margin:12px 0 0;color:var(--muted);font-size:10px;line-height:1.7;letter-spacing:.03em}</style>
+.video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#171816;overflow:hidden}.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.video-note{margin:12px 0 0;color:var(--muted);font-size:10px;line-height:1.7;letter-spacing:.03em}
+/* Accessible responsive primary navigation */
+.menu-toggle{display:none;align-items:center;justify-content:center;gap:9px;margin-left:auto;padding:10px 13px;border:1px solid var(--gold);background:transparent;color:inherit;font:inherit;font-size:10px;letter-spacing:.13em;text-transform:uppercase;cursor:pointer}
+.menu-toggle-icon{display:inline-flex;flex-direction:column;gap:3px;width:15px}
+.menu-toggle-icon span{display:block;width:100%;height:1px;background:currentColor;transition:transform .18s ease}
+.menu-toggle[aria-expanded="true"] .menu-toggle-icon span:first-child{transform:translateY(4px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] .menu-toggle-icon span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] .menu-toggle-icon span:last-child{transform:translateY(-4px) rotate(-45deg)}
+@media(max-width:950px){
+ .site-header{display:flex;flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+ .site-header nav#site-navigation{flex:0 0 100%;width:100%;flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:0;margin:8px 0 0;padding:6px 0 10px}
+ .site-header nav#site-navigation a{display:block;width:100%;padding:12px 4px;border-top:1px solid rgba(0,0,0,.12)}
+ .site-header nav#site-navigation a.navbtn{margin-top:8px;text-align:center;padding:13px 16px}
+ html.js .site-header .menu-toggle{display:inline-flex}
+ html.js .site-header nav#site-navigation{display:none}
+ html.js .site-header nav#site-navigation.is-open{display:flex}
+}
+@media(min-width:951px){.menu-toggle{display:none!important}}
+
+</style>
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"ZORAYA GROUP LIMITED","url":"https://www.zorayagroup.com/","logo":"https://www.zorayagroup.com/images/zoraya-logo.webp","image":"https://www.zorayagroup.com/images/zoraya-logo.webp","email":"Ben@zorayagroup.com","telephone":"+852 5575 4850","identifier":{"@type":"PropertyValue","propertyID":"Hong Kong Business Registration Number","value":"73850995"},"description":"International furniture sourcing, custom manufacturing coordination, quality inspection and project furnishing solutions for hospitality, residential and commercial projects.","sameAs":["https://www.linkedin.com/company/zoraya-group/","https://www.youtube.com/@ZorayaGroup-b7z","https://www.facebook.com/zorayagroupuae/"]}
@@ -67,7 +86,7 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}nav a{transitio
 <style id="shared-preview-navigation">nav{flex-wrap:wrap}nav .navbtn{display:inline-block;padding:12px 16px;border:1px solid var(--gold,#b4935b);background:var(--gold,#b4935b);color:#171816;font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}nav .navbtn:hover{color:#171816;filter:brightness(1.04)}</style>
 </head>
 <body>
-<header class="wrap top"><a class="logo" href="/" aria-label="ZORAYA Group home"><img src="/images/zoraya-logo.webp" alt="ZORAYA GROUP"></a><nav aria-label="Primary navigation"><a href="/">Home</a><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/industries.html">Industries</a><a href="/apartment-projects.html">Apartment Projects</a><a href="/materials-finishes.html">Materials &amp; Finishes</a><a href="/completed-projects.html">Projects</a><a href="/hotel-transformation.html">Insights</a><a href="/#partners">Specialist Partners</a><a class="navbtn" href="/contact.html">Discuss a Project</a></nav></header>
+<header class="wrap top site-header"><a class="logo" href="/" aria-label="ZORAYA Group home"><img src="/images/zoraya-logo.webp" alt="ZORAYA GROUP"></a><button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="Toggle primary navigation"><span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span><span class="menu-toggle-label">Menu</span></button><nav id="site-navigation" aria-label="Primary navigation"><a href="/">Home</a><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/industries.html">Industries</a><a href="/apartment-projects.html">Apartment Projects</a><a href="/materials-finishes.html">Materials &amp; Finishes</a><a href="/completed-projects.html">Projects</a><a href="/hotel-transformation.html">Insights</a><a href="/#partners">Specialist Partners</a><a class="navbtn" href="/contact.html">Discuss a Project</a></nav></header>
 <main>
 <section class="wrap hero"><div><div class="eyebrow">Complete Furniture Project Solutions · UAE &amp; Qatar</div><h1>Complete furnishing.<br><em>One coordinated plan.</em></h1><p class="approved-tagline">Your Partner for Complete Furniture Project Solutions.</p><div class="hero-copy"><strong>From a single property to an entire apartment development.</strong><br>ZORAYA GROUP coordinates furniture sourcing, custom manufacturing, material approvals, quality checks and delivery planning for hotels, palaces, luxury residences, offices and multi-unit residential projects. Operating from the UAE and serving the UAE and Qatar, the founder personally meets clients and visits project sites by arrangement. We bring selected manufacturers, suppliers and independent specialists together around your agreed project scope.</div><div class="actions"><a class="btn primary" href="#contact">Discuss Your Project ↗</a><a class="btn" href="/apartment-projects.html">Furnish an Entire Development</a></div><p class="hero-proof">Apartment buildings · Hotels · Palaces · Luxury residences</p></div><div class="hero-media"><img src="/images/luxury-palace-dubai-2026.webp" alt="Interior visualisation reference for the Luxury Palace Project in Dubai, UAE — 2026, joint project"><div class="hero-caption">Luxury Palace Project · Dubai, UAE · 2026 · Joint project · Visualisation reference</div></div></section>
 <section class="section white" id="featured-palace-video"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Featured Concept Film</div><h2>A vision for exceptional palace spaces.</h2></div><p>Explore a ZORAYA GROUP concept showcasing the atmosphere, furnishings and detailing that can shape a distinguished palace interior.</p></div><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/r0m1LkIzZx8?rel=0" title="ZORAYA GROUP — Luxury Palace Furnishing Concept" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p class="video-note">Concept visualisation for inspiration. This film is not presented as a completed ZORAYA GROUP project.</p></div></section><section class="section" id="hotel-transformation"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Featured Insight</div><h2>Hotel transformation: from outdated to five-star-inspired.</h2></div><p>Discover how a tired, dated hotel can be thoughtfully renewed through furniture, finishes, guest-room improvements and coordinated project delivery.</p></div><div class="feature"><div class="feature-copy"><div class="eyebrow">Hotel Renovation &amp; Furnishing</div><h3>Give an ageing hotel a new guest experience.</h3><p>Explore the key considerations behind transforming dated rooms and public spaces — from furniture sourcing and custom manufacturing to acoustic improvements, quality checks and delivery coordination. Fire-safety requirements must always be confirmed against the approved project strategy and local authority requirements.</p><a href="/hotel-transformation.html">Read the hotel transformation article ↗</a></div><div class="feature-img" role="img" aria-label="Illustrative contemporary hotel interior reference"></div></div><p class="fineprint">Illustrative design direction, not a representation of a completed ZORAYA GROUP project.</p></div></section>
@@ -81,4 +100,28 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}nav a{transitio
 <section class="contact" id="contact"><div class="wrap contact-inner"><div><div class="eyebrow">Start a Conversation</div><h2>Tell us about your next project.</h2><p>Share your project type, location, estimated quantities and target schedule. We'll be happy to discuss the right next steps.</p><p><strong>+852 5575 4850</strong> · Ben@zorayagroup.com</p></div><div class="contact-links"><a class="btn primary" href="https://wa.me/85255754850?text=Hello%20ZORAYA%20GROUP%2C%20I%20would%20like%20to%20discuss%20a%20project.">WhatsApp Us ↗</a><a class="btn" href="mailto:Ben@zorayagroup.com?subject=ZORAYA%20GROUP%20Project%20Enquiry">Email Enquiry ↗</a></div></div></section>
 </main>
 <footer class="footer"><div class="wrap foot"><div><strong>ZORAYA GROUP LIMITED</strong><br><span>Hong Kong Business Registration No. 73850995</span> · Your Partner for Complete Furniture Project Solutions.</div><div>UAE operating base · UAE &amp; Qatar project enquiries</div><div class="social-links">Follow ZORAYA GROUP: <a href="https://www.linkedin.com/company/zoraya-group/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://www.youtube.com/@ZorayaGroup-b7z" target="_blank" rel="noopener noreferrer">YouTube</a> · <a href="https://www.facebook.com/zorayagroupuae/" target="_blank" rel="noopener noreferrer">Facebook</a></div><div>© 2026 ZORAYA GROUP</div></div><div class="brand-tagline">Your Partner for Complete Furniture Project Solutions.</div></footer>
+<script>
+document.documentElement.classList.add('js');
+(function () {
+  const button = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('site-navigation');
+  if (!button || !nav) return;
+  const label = button.querySelector('.menu-toggle-label');
+  const setOpen = (open) => {
+    button.setAttribute('aria-expanded', String(open));
+    nav.classList.toggle('is-open', open);
+    if (label) label.textContent = open ? 'Close' : 'Menu';
+  };
+  button.addEventListener('click', () => setOpen(button.getAttribute('aria-expanded') !== 'true'));
+  nav.addEventListener('click', (event) => {
+    if (event.target.closest('a')) setOpen(false);
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') setOpen(false);
+  });
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 950) setOpen(false);
+  });
+})();
+</script>
 </body></html>
