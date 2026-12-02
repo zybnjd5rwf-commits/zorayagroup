@@ -36,7 +36,7 @@ The sitemap includes all thirteen HTML pages.
 ## Brand and project assets
 
 - Original user-supplied full ZORAYA artwork is accessible in the Library as `Zoraya Group Luxury Marble Logo(1).png` (1536 × 1024). The preview header uses a proportional web-delivery copy at `images/zoraya-logo.webp`; the source artwork remains untouched. The root `favicon.png` is the matching 64 × 64 Z emblem used for browser tabs.
-- The Luxury Palace project photograph from the user-supplied archive is available as `images/luxury-palace-dubai-2026.webp` and is shown on the selected-projects page.
+- The Luxury Palace image at `images/luxury-palace-dubai-2026.webp` is a visualisation reference, not completed-site photography; the selected-projects page labels it accordingly.
 - Dubai Hills Project | Dubai, UAE — 2025 is a joint project. Its recovered source video carries a visible “Blanc” watermark; preserve it if the video is integrated.
 - Luxury Palace Project | Dubai, UAE — 2026 is a joint project.
 - Palm Jumeirah Villa | Dubai, UAE — 2026 is ZORAYA's own project.
@@ -47,13 +47,13 @@ The sitemap includes all thirteen HTML pages.
 
 1. The hotel transformation article no longer embeds third-party photographs. Neutral placeholders remain until approved project photography or rights-cleared commissioned imagery is available.
 2. Restore the Dubai Hills source video and poster from the recovered archive, preserving the visible “Blanc” watermark. The source video is not yet integrated into the website.
-3. Restore approved photographs for Palm Jumeirah Villa and Palm Jumeirah Majlis when available. Do not substitute unrelated stock or generated images.
+3. Palm Jumeirah Villa is represented by the supplied exterior photograph. Palm Jumeirah Majlis remains a 3D visualisation reference until approved completed-site photography is available. Do not substitute unrelated stock or generated images.
 4. Review all pages at desktop and mobile sizes, including logo rendering, favicon, contact links, image loading, HTTPS, redirects and navigation.
 5. Check the hotel article's technical and regulatory wording with the project's appointed consultants before using it as a compliance claim. The article correctly states that 60-minute fire-rated doors are not automatically required at every door.
 
 ## Current status
 
-This is a content and navigation preview, not a production-ready release. The branch has not been published to the live site. Browser-level visual QA and Cloudflare preview deployment checks remain outstanding.
+This is a private content and navigation preview, not a production-ready release. The branch has not been published to the live site. Cloudflare build/deploy stages have succeeded; authenticated visual QA of the deployed Access-protected site remains outstanding. Source-level browser rendering has been completed for the Home and Services pages only, not all thirteen pages.
 
 
 ## Restoration updates — 17 November 2026
@@ -503,3 +503,17 @@ These live settings require explicit approval before any changes are made. The p
 - The actual Pages preview alias returns HTTP 302 to the Cloudflare Access sign-in endpoint (final response HTTP 200 sign-in page). The authenticated deployed site therefore remains unavailable to this browser session; do not mark deployed desktop/mobile visual QA complete.
 - Production redirect observations (read-only): `http://zorayagroup.com/` returned HTTP 307 to `https://zorayagroup.com/` and then HTTP 200. `https://www.zorayagroup.com/` returned HTTP 200 with no redirect to the apex host. Preview canonical URLs and sitemap entries currently use the www host. No DNS, SSL, redirect, Access or other production settings were changed.
 - Link audit remains source-level only: WhatsApp and email hrefs are present throughout; telephone href is present on Contact. No click-through was performed through the Access-protected preview.
+
+## Latest restoration run — 2 December 2026
+
+- Latest content change: `services.html` expanded with a new **Supply Categories** section covering bespoke, loose and fixed furniture; joinery and cabinetry; lighting and decorative items; materials and finishes; and interior fit-out supply packages. The wording makes clear that this is supply coordination, not construction or fit-out work performed by ZORAYA. The categories are supported by the ZORAYA company profile.
+- The Services page source was rendered with Cloudflare Browser Rendering at mobile 390 × 844 and desktop 1440 × 900. The five supply-category cards stack cleanly on mobile and form a three-column grid on desktop. This is source rendering, not an authenticated check of the deployed Pages site.
+- Re-ran a static source audit across all thirteen HTML pages after the Services update: all have a unique title, meta description, canonical URL, one H1, approved tagline, preview noindex metadata, ten-link primary navigation, logo reference, both favicon references, WhatsApp and email links. Only Contact contains a telephone link, as intended.
+- All seven required service items are present in the Services page: furniture sourcing and supply, custom furniture, manufacturing coordination, quality inspection, export and container coordination, project coordination, and installation arrangements.
+- Current branch head before this documentation update: `7544464be33e17423747fdffdc2e547f6b4e4bee`. Comparison with `main`: preview 212 commits ahead and 95 behind; branches remain diverged. No merge or rebase was performed.
+- That content commit was deployed to Cloudflare Pages preview as `8502544a-da0c-46ae-9eea-aa39c517d14c` (short ID `8502544a`), with successful build and deploy stages. The alias remains `https://website-restoration-preview.zorayagroup-site.pages.dev`.
+- Exact approved Library artwork was retrieved and verified: `Zoraya Group Luxury Marble Logo(1).png`, PNG, 1536 × 1024, RGBA, 3,025,511 bytes, SHA-256 `fb1a26cf5a3d427f589544e468fb0c8924c187bcbd1b0d60b7c2be27cade18c8`. The original bytes remain unchanged in the Library. The repository still uses the existing 180 × 120 WebP delivery copy; the original PNG has not been transferred into GitHub, so do not claim the original high-resolution artwork is deployed.
+- The requested recovered archive `/mnt/data/files/Zoraya-Group-Website-Updated.zip` is not present in the current workspace. The Library ZIP inventory contains only `ZORAYA_Palace_Website_Images_4.zip` and its duplicate. No fresh archive comparison is claimed.
+- Latest verified production deployment remains `3d5abdc0-ee37-4d74-bd48-a87565355a44` from `main` commit `8d22e2e8addb1a7e2dd3207dda514365a5cf937a`. No production files, DNS, SSL/TLS, security, Access or redirect settings were changed.
+- Redirect observations remain read-only: HTTP apex returned 307 to HTTPS apex, then 200; HTTPS www returned 200 without redirect to apex. Canonical URLs and sitemap continue to use www. Do not change production redirects or canonical host as part of preview work.
+- The preview alias remains protected by Cloudflare Access (302 to sign-in, final sign-in page 200). Actual authenticated deployed-site rendering and contact-link click-through remain unverified.
