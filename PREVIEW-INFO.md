@@ -494,3 +494,12 @@ These live settings require explicit approval before any changes are made. The p
 - WhatsApp/email/telephone hrefs were checked in source only; live click-through is outstanding.
 - HTTP/HTTPS and www/apex redirect status codes were not independently verified. Canonical URLs currently use `www.zorayagroup.com`; do not change canonical host or Cloudflare redirects until the preferred host and redirect behavior are confirmed.
 - Preview indexing protections (`noindex,nofollow` and disallow-all `robots.txt`) remain in place pending approval. Review them before any public release.
+
+### Responsive source-rendering and access checks — 2 December 2026
+
+- Rendered the current `index.html` source from `website-restoration-preview` using Cloudflare Browser Rendering, with repository image assets loaded from the public GitHub raw paths. This is a source-rendering check, not an authenticated Pages deployment check.
+- Mobile viewport 390 × 844: document scroll width 390 (no horizontal overflow); menu button opens the navigation; Escape closes it; 10 primary navigation links present.
+- Desktop viewport 1440 × 900: document scroll width 1440 (no horizontal overflow); primary navigation computed as flex; menu button hidden; 10 primary navigation links present.
+- The actual Pages preview alias returns HTTP 302 to the Cloudflare Access sign-in endpoint (final response HTTP 200 sign-in page). The authenticated deployed site therefore remains unavailable to this browser session; do not mark deployed desktop/mobile visual QA complete.
+- Production redirect observations (read-only): `http://zorayagroup.com/` returned HTTP 307 to `https://zorayagroup.com/` and then HTTP 200. `https://www.zorayagroup.com/` returned HTTP 200 with no redirect to the apex host. Preview canonical URLs and sitemap entries currently use the www host. No DNS, SSL, redirect, Access or other production settings were changed.
+- Link audit remains source-level only: WhatsApp and email hrefs are present throughout; telephone href is present on Contact. No click-through was performed through the Access-protected preview.
