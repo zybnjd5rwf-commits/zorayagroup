@@ -468,3 +468,29 @@ These live settings require explicit approval before any changes are made. The p
 
 ### Production protection
 - No changes were made to `main`, the production deployment, production DNS, SSL/TLS, security, Access, redirect settings, or public company/social profiles.
+
+## Restoration audit — 2 December 2026
+
+### Repository and deployment state
+- Repository comparison: `main...website-restoration-preview` is diverged; preview is 208 commits ahead and 95 behind. Merge base: `3295a6439d7d82c84401213e45959aca49b41cf5`. Do not merge or rebase as part of preview work.
+- Cloudflare Pages project: `zorayagroup-site`; production branch remains `main`; preview branch allow-list includes `website-restoration-preview` and `website-finish-private-preview`.
+- Last confirmed preview deployment before this audit: `568e98f4-e4c7-4c68-838f-0b3797efe030`, commit `9f4d441450c04749a4f99d6a047fb3b9b7c24bdb`, successful deploy stage.
+- Last confirmed production deployment at audit time: `3d5abdc0-ee37-4d74-bd48-a87565355a44`, from `main` commit `8d22e2e8addb1a7e2dd3207dda514365a5cf937a`. No production API writes were made during this audit.
+
+### Source review
+- Reviewed all 13 HTML pages listed above. Each has a unique title, meta description, canonical URL, one H1, the approved tagline, temporary `noindex,nofollow`, responsive navigation markup, logo/favicon references, image alternative text, and WhatsApp/email links in the source.
+- `contact.html` additionally contains a telephone link. Presence in HTML is not proof of live click-through.
+- Found that `materials-finishes.html` had a shortened seven-link navigation missing Industries, Hotel Transformation/Insights and Specialist Partners. Restored the same ten-link primary navigation used by the other pages and retained `aria-current="page"` on Materials & Finishes. Change committed to this preview branch as `dafd824b7a42952c503fc43630dd03f5cd8ed626`.
+- Services page includes furniture sourcing and supply, custom furniture, manufacturing coordination, quality inspection, export/container coordination, 3D presentation coordination, project coordination, installation arrangements and delivery planning, with delivery/installation described as scope-dependent coordination.
+- About and home copy continue to identify MD Interior Design & Trading as an independent business, not owned by or part of ZORAYA. Project cards retain the stated joint-project/ZORAYA-project labels and visualisation/source disclosures.
+
+### Source assets and archive
+- Located and materialized the exact Library artwork `Zoraya Group Luxury Marble Logo(1).png`. Verified PNG, 1536 × 1024, RGBA, 3,025,511 bytes; SHA-256: `fb1a26cf5a3d427f589544e468fb0c8924c187bcbd1b0d60b7c2be27cade18c8`. Original bytes were not modified.
+- The deployed repository still references `images/zoraya-logo.webp`; the original PNG has not yet been added to GitHub. The available GitHub text-file writer does not accept a local binary path, so no substitute or recreated logo was uploaded.
+- Requested archive `/mnt/data/files/Zoraya-Group-Website-Updated.zip` is absent. Library ZIP inventory contains only `ZORAYA_Palace_Website_Images_4.zip` and its duplicate, which are not the recovered website archive. No archive comparison is claimed.
+
+### Remaining verification
+- The preview URL could not be retrieved by the external browser inspection; actual authenticated desktop/mobile rendering and interactive click-through remain unverified.
+- WhatsApp/email/telephone hrefs were checked in source only; live click-through is outstanding.
+- HTTP/HTTPS and www/apex redirect status codes were not independently verified. Canonical URLs currently use `www.zorayagroup.com`; do not change canonical host or Cloudflare redirects until the preferred host and redirect behavior are confirmed.
+- Preview indexing protections (`noindex,nofollow` and disallow-all `robots.txt`) remain in place pending approval. Review them before any public release.
