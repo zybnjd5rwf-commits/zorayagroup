@@ -98,35 +98,141 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}nav a{transitio
 .confidence-note{margin:18px 0 0;color:var(--muted);font-size:10px;line-height:1.7}
 @media(max-width:900px){.confidence-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){.confidence-heading{grid-template-columns:1fr;gap:12px}.confidence-grid{grid-template-columns:1fr}.confidence-grid article{min-height:0}.confidence{padding:55px 0}}
-</style></head>
+</style><style id="homepage-redesign">
+.home-hero{padding:48px 0 52px;gap:6%;grid-template-columns:1.02fr .98fr}
+.home-hero h1{font-size:clamp(48px,5.5vw,72px);margin:14px 0 16px}
+.home-hero .approved-tagline{margin-bottom:12px}
+.home-hero .hero-copy{font-size:14px;line-height:1.78}
+.home-hero-media{height:430px;max-height:52vw}
+.home-hero-media img{object-fit:cover;object-position:center 45%}
+.home-hero .hero-proof{margin-top:17px}
+.home-sector-band{background:var(--night);color:#e8dfce}
+.home-sector-inner{min-height:58px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.home-sector-inner span{font-size:10px;letter-spacing:.13em;text-transform:uppercase}
+.home-sector-inner i{width:4px;height:4px;border-radius:50%;background:var(--gold)}
+.home-sectors{padding:60px 0 56px}
+.home-sectors .section-head{margin-bottom:25px}
+.home-sectors .sector{min-height:260px;padding:20px}
+.home-sectors .sector h3{font-size:23px}
+.home-sectors .sector p{max-width:240px}
+.home-sectors .sector:hover{filter:brightness(1.08)}
+.home-process{padding:62px 0;background:#eee8dc}
+.home-process .section-head{margin-bottom:28px}
+.home-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.home-steps article{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--gold);padding:20px 22px;min-height:156px}
+.home-steps b{font:500 24px 'Playfair Display',serif;color:var(--gold)}
+.home-steps h3{font:500 19px 'Playfair Display',serif;margin:8px 0}
+.home-steps p{font-size:11px;line-height:1.7;color:var(--muted);margin:0}
+.home-process-note{font-size:10px;color:var(--muted);line-height:1.7;margin:17px 0 0}
+.home-capabilities{background:var(--night);color:#fff;padding:44px 0}
+.home-capabilities-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:8%;align-items:center}
+.home-capabilities h2,.home-portfolio h2{font:500 clamp(30px,3.4vw,42px)/1.12 'Playfair Display',serif;margin:10px 0 12px}
+.home-capabilities p,.home-portfolio p{font-size:12px;line-height:1.8;color:#c7c2b8;margin:0;max-width:650px}
+.home-network{border-left:1px solid var(--gold);padding:7px 0 7px 24px;display:flex;flex-direction:column;gap:9px}
+.home-network strong{font:500 21px 'Playfair Display',serif;color:#e5c995}
+.home-network span{font-size:11px;line-height:1.75;color:#c7c2b8}
+.home-portfolio{padding:48px 0}
+.home-portfolio-inner{display:flex;justify-content:space-between;align-items:center;gap:28px}
+.home-portfolio p{color:var(--muted);max-width:620px}
+.home-portfolio .btn{white-space:nowrap}
+.home-portfolio h2{max-width:600px}
+@media(max-width:950px){
+ .home-hero{grid-template-columns:1fr;gap:26px;padding:42px 0}
+ .home-hero-media{height:370px;max-height:none}
+ .home-steps{grid-template-columns:repeat(2,1fr)}
+ .home-capabilities-inner{gap:28px}
+}
+@media(max-width:620px){
+ .home-hero{padding:34px 0 38px}
+ .home-hero h1{font-size:45px}
+ .home-hero-media{height:270px}
+ .home-sector-inner{justify-content:center;padding:14px 0;gap:10px 14px}
+ .home-sector-inner span{font-size:9px}
+ .home-sectors,.home-process{padding:46px 0}
+ .home-sectors .sectors{grid-template-columns:repeat(2,1fr);gap:8px}
+ .home-sectors .sector{min-height:210px;padding:14px}
+ .home-sectors .sector h3{font-size:18px}
+ .home-sectors .sector p{font-size:10px}
+ .home-steps{grid-template-columns:1fr;gap:9px}
+ .home-steps article{min-height:0;padding:17px 18px}
+ .home-capabilities{padding:38px 0}
+ .home-capabilities-inner{grid-template-columns:1fr;gap:20px}
+ .home-network{padding-left:17px}
+ .home-portfolio{padding:38px 0}
+ .home-portfolio-inner{display:block}
+ .home-portfolio .btn{margin-top:18px}
+}
+</style>
+</head>
 <body>
 <header class="wrap top site-header"><a class="logo" href="/" aria-label="ZORAYA Group home"><img src="/images/zoraya-logo.webp" alt="ZORAYA GROUP" width="132" height="74"></a><button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="Toggle primary navigation"><span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span><span class="menu-toggle-label">Menu</span></button><nav id="site-navigation" aria-label="Primary navigation"><a href="/">Home</a><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/industries.html">Industries</a><a href="/apartment-projects.html">Apartment Projects</a><a href="/materials-finishes.html">Materials &amp; Finishes</a><a href="/completed-projects.html">Projects</a><a href="/hotel-transformation.html">Insights</a><a href="/#partners">Specialist Partners</a><a class="navbtn" href="/contact.html">Discuss a Project</a></nav></header>
 <main>
-<section class="wrap hero"><div><div class="eyebrow">Complete Furniture Project Solutions · UAE &amp; Qatar</div><h1>Complete furnishing.<br><em>One coordinated plan.</em></h1><p class="approved-tagline">Your Partner for Complete Furniture Project Solutions.</p><div class="hero-copy"><strong>From a single property to an entire apartment development.</strong><br>ZORAYA GROUP coordinates furniture sourcing, custom manufacturing, material approvals, quality checks and delivery planning for hotels, palaces, luxury residences, offices and multi-unit residential projects. Operating from the UAE and serving the UAE and Qatar, the founder personally meets clients and visits project sites by arrangement. We bring selected manufacturers, suppliers and independent specialists together around your agreed project scope.</div><div class="actions"><a class="btn primary" href="#contact">Discuss Your Project ↗</a><a class="btn" href="/apartment-projects.html">Furnish an Entire Development</a></div><p class="hero-proof">Hotels &amp; resorts · Palaces &amp; villas · Apartment developments · Offices</p></div><div class="hero-media"><img src="/images/luxury-palace-dubai-2026.webp" alt="Interior visualisation reference for the Luxury Palace Project in Dubai, UAE — 2026, joint project"><div class="hero-caption">Luxury Palace Project · Dubai, UAE · 2026 · Joint project · Visualisation reference</div></div></section>
-<section class="confidence section" aria-labelledby="confidence-title">
-  <div class="wrap">
-    <div class="confidence-heading">
-      <div><div class="eyebrow">One Clear Point of Contact</div><h2 id="confidence-title">You bring the project.<br><em>We coordinate the right resources.</em></h2></div>
-      <p>From a focused furniture package to a complex, multi-area development, we start by understanding what the project needs. We then coordinate suitable suppliers and independent specialists around the scope agreed with you.</p>
-    </div>
-    <div class="confidence-grid">
-      <article><span>01</span><h3>One coordinated relationship</h3><p>A clear point of contact to help align the brief, quotations, suppliers, quality follow-up and delivery planning.</p></article>
-      <article><span>02</span><h3>A broad specialist network</h3><p>Access to selected independent manufacturers, suppliers and specialist providers, matched to the requirements of each project.</p></article>
-      <article><span>03</span><h3>Clear scope &amp; approvals</h3><p>Specifications, samples, responsibilities, commercial terms and quality criteria are reviewed and agreed before work proceeds.</p></article>
-      <article><span>04</span><h3>Visibility through delivery</h3><p>Coordinated production follow-up, inspection arrangements, packing, export and delivery planning within the agreed scope.</p></article>
-    </div>
-    <p class="confidence-note">Every project is assessed individually. Services, specialist appointments, responsibilities, timelines and delivery commitments are confirmed in writing before proceeding.</p>
+<section class="wrap hero home-hero">
+  <div class="home-hero-copy">
+    <div class="eyebrow">Complete Furniture Project Solutions · UAE &amp; Qatar</div>
+    <h1>One partner.<br><em>Every project.</em></h1>
+    <p class="approved-tagline">Your Partner for Complete Furniture Project Solutions.</p>
+    <p class="hero-copy"><strong>From a single luxury property to a hotel, resort, office or complete development.</strong><br>ZORAYA GROUP brings together furniture sourcing, selected manufacturing partners and independent specialists, coordinating the agreed scope through approvals, quality follow-up and delivery planning.</p>
+    <div class="actions"><a class="btn primary" href="#contact">Discuss Your Project ↗</a><a class="btn" href="#project-process">How It Works</a></div>
+    <p class="hero-proof">Hotels &amp; resorts · Palaces &amp; villas · Apartments · Offices</p>
+  </div>
+  <div class="hero-media home-hero-media">
+    <img src="/images/luxury-palace-dubai-2026.webp" alt="Illustrative interior visualisation reference for a Dubai palace furnishing project" width="1200" height="900" fetchpriority="high" decoding="async">
+    <div class="hero-caption">Project visualisation reference · Dubai, UAE</div>
   </div>
 </section>
-<section class="section white" id="featured-palace-video"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Featured Concept Film</div><h2>A vision for exceptional palace spaces.</h2></div><p>Explore a ZORAYA GROUP concept showcasing the atmosphere, furnishings and detailing that can shape a distinguished palace interior.</p></div><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/r0m1LkIzZx8?rel=0" title="ZORAYA GROUP — Luxury Palace Furnishing Concept" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p class="video-note">Concept visualisation for inspiration. This film is not presented as a completed ZORAYA GROUP project.</p></div></section><section class="section" id="hotel-transformation"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Featured Insight</div><h2>Hotel transformation: from outdated to five-star-inspired.</h2></div><p>Discover how a tired, dated hotel can be thoughtfully renewed through furniture, finishes, guest-room improvements and coordinated project delivery.</p></div><div class="feature"><div class="feature-copy"><div class="eyebrow">Hotel Renovation &amp; Furnishing</div><h3>Give an ageing hotel a new guest experience.</h3><p>Explore the key considerations behind transforming dated rooms and public spaces — from furniture sourcing and custom manufacturing to acoustic improvements, quality checks and delivery coordination. Fire-safety requirements must always be confirmed against the approved project strategy and local authority requirements.</p><a href="/hotel-transformation.html">Read the hotel transformation article ↗</a></div><div class="feature-img" role="img" aria-label="Illustrative contemporary hotel interior reference"></div></div><p class="fineprint">Illustrative design direction, not a representation of a completed ZORAYA GROUP project.</p></div></section>
-<section class="trust"><div class="wrap trust-inner"><strong>From sourcing to site delivery</strong><span>China sourcing</span><span>Custom manufacturing</span><span>Quality control</span><span>Export &amp; logistics</span><span>Project coordination</span></div></section><section class="section process-intro" id="project-process"><div class="wrap"><div class="section-head"><div><div class="eyebrow">A Clear Project Journey</div><h2>From the first brief to delivery planning.</h2></div><p>Every project is different. We build the supply plan around your drawings, BOQ, room schedule, quantities, approved specifications and target programme.</p></div><div class="steps"><article class="step"><b>01</b><h3>Understand the brief</h3><p>Review the project type, drawings, BOQ, room schedule, quantities, budget framework and delivery requirements.</p></article><article class="step"><b>02</b><h3>Specify &amp; approve</h3><p>Coordinate product options, dimensions, materials, finishes, samples and 3D presentations through the agreed specialists.</p></article><article class="step"><b>03</b><h3>Source &amp; inspect</h3><p>Coordinate selected suppliers, manufacturing follow-up and quality checks against approved specifications.</p></article><article class="step"><b>04</b><h3>Plan delivery</h3><p>Coordinate consolidation, export logistics, shipment planning and delivery or installation arrangements within the agreed scope.</p></article></div><div class="process-cta"><a class="btn" href="/services.html">Explore Our Services ↗</a><a class="btn" href="/contact.html">Send a Project Brief ↗</a></div></div></section>
-<section class="section white" id="sectors"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Sectors We Support</div><h2>Solutions for every scale of space.</h2></div><p>We coordinate furniture supply and furnishing packages around each project's specifications, quantities, budget framework and delivery schedule.</p></div><div class="sectors"><article class="sector"><div><small>01 / Hospitality</small><h3>Hotels &amp; Resorts</h3><p>Guest rooms, suites, lobbies, restaurants and public areas.</p></div></article><article class="sector"><div><small>02 / Private Estates</small><h3>Palaces &amp; Villas</h3><p>Bespoke furniture and furnishing coordination for luxury residences.</p></div></article><article class="sector"><div><small>03 / Developments</small><h3>Apartment Buildings &amp; Developments</h3><p>Furniture sourcing and coordinated furnishing for complete apartment buildings, multiple floors, residential units, lobbies and shared amenities.</p></div></article><article class="sector"><div><small>04 / Corporate</small><h3>Office Projects</h3><p>Executive offices, boardrooms, reception and workplace furniture.</p></div></article></div><div class="fineprint">These sector panels are illustrative design elements, not photographs of completed ZORAYA projects.</div><div class="actions" aria-label="Explore project sectors"><a class="btn" href="/hotels.html">Hotels</a><a class="btn" href="/palaces.html">Palaces</a><a class="btn" href="/villas.html">Villas</a><a class="btn" href="/apartment-projects.html">Apartment Developments</a><a class="btn" href="/office-projects.html">Office Projects</a></div></div></section>
-<section class="section" id="capabilities"><div class="wrap story-grid"><div class="story"><div class="eyebrow">What We Do</div><h2>Better coordination. Fewer avoidable delays.</h2><p>Large furnishing projects can involve many factories, product specifications, samples, inspections and shipments. ZORAYA GROUP helps bring those moving parts together through a clear and coordinated supply process.</p><p>We focus on furniture sourcing and supply, manufacturing follow-up, quality checks and logistics coordination. Specialist interior design and fit-out services can be arranged separately through our independent partner network when a project requires them.</p></div><div class="capabilities"><article class="cap"><b>Furniture Sourcing</b><p>Identify suitable suppliers and product options against the approved brief.</p></article><article class="cap"><b>Custom Manufacturing</b><p>Coordinate made-to-order furniture, finishes, samples and specifications.</p></article><article class="cap"><b>Quality Inspection</b><p>Check products against agreed samples, drawings and project requirements.</p></article><article class="cap"><b>Quotation Management</b><p>Clear itemised quotations with quantities, pricing and FOB terms where applicable.</p></article><article class="cap"><b>Container Planning</b><p>Consolidate orders and coordinate loading plans to use shipment space efficiently.</p></article><article class="cap"><b>Export &amp; Logistics</b><p>Coordinate with suppliers and freight partners for export and delivery planning.</p></article><article class="cap"><b>Installation Coordination</b><p>Work with local installation teams and project representatives where required.</p></article><article class="cap"><b>Project Communication</b><p>Keep the client, suppliers and delivery partners aligned throughout the process.</p></article></div></div></section>
-<section class="wrap feature"><div class="feature-img" aria-hidden="true"></div><div class="feature-copy"><div class="eyebrow">Our Portfolio</div><h3>Real projects.<br>Carefully coordinated.</h3><p>Selected project highlights and collaborations across the UAE, presented with clear project attribution and transparent labels for supplied photography, project-video stills and design visualisation references.</p><a href="/completed-projects.html">Explore completed projects ↗</a></div></section>
-<section class="section" id="partners"><div class="wrap partner"><div class="story"><div class="eyebrow">Independent Specialist Network</div><h2>The right expertise for each project scope.</h2><p>ZORAYA GROUP remains the main client-facing partner for furniture sourcing, manufacturing coordination, quality control and delivery planning. Where a project requires additional specialist services, we work with selected independent providers under clearly agreed project scopes.</p></div><div class="partner-card"><div class="eyebrow">Independent Specialist Service Partner</div><h3>MD Interior Design &amp; Trading</h3><p>MD provides specialist services for hospitality, luxury residential and office projects, including:</p><ul><li>Hotel Interior Design</li><li>Hotel Fit-Out</li><li>Luxury Residential Interior Design</li><li>Luxury Residential Fit-Out</li><li>Office Fit-Out</li></ul><p class="partner-note">Where a project requires specialist interior design or fit-out, ZORAYA GROUP may coordinate with MD Interior Design &amp; Trading, an independent specialist company. MD is not owned by or part of ZORAYA GROUP. Each company contracts and delivers its own agreed scope, with responsibilities and commercial arrangements confirmed separately for each project.</p></div></div></section>
-<section class="section white" id="approach"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Our Process</div><h2>From design to door-to-door delivery.</h2></div><p>One coordinated project journey, bringing together specialist design and installation, furniture supply, quality checks and delivery to your project destination.</p></div><div class="steps"><article class="step"><b>01</b><h3>Design &amp; Plan</h3><p>Where requested, ZORAYA GROUP can coordinate 3D concepts and visual presentations through independent specialist providers, alongside interior design or fit-out services under a separately agreed project scope.</p></article><article class="step"><b>02</b><h3>Source &amp; Manufacture</h3><p>ZORAYA coordinates suitable suppliers, custom furniture production, materials, finishes, samples and quotations.</p></article><article class="step"><b>03</b><h3>Quality Control</h3><p>We follow production and check goods against approved samples, specifications and agreed quality requirements before dispatch.</p></article><article class="step"><b>04</b><h3>Door-to-Door Delivery</h3><p>We can arrange export, freight, customs coordination and delivery to the project destination, subject to the agreed scope.</p></article><article class="step"><b>05</b><h3>Installation &amp; Handover</h3><p>ZORAYA GROUP can coordinate furniture delivery and work with independently appointed local teams for installation or fit-out where included in the agreed project scope. Where requested, a post-installation deep clean can also be arranged through an independent local cleaning provider before handover, subject to the written project scope.</p></article></div></div></section>
-<section class="statement"><div class="wrap statement-inner"><div><div class="eyebrow">The ZORAYA Difference</div><h2>A dependable partner for demanding project timelines.</h2></div><p>We help clients reduce unnecessary supplier coordination, maintain visibility over product requirements and plan the furnishing process with greater control.</p></div></section>
-<section class="contact" id="contact"><div class="wrap contact-inner"><div><div class="eyebrow">Start a Conversation</div><h2>Tell us about your next project.</h2><p>Share your project type, location, estimated quantities and target schedule. We'll be happy to discuss the right next steps.</p><p><strong>+852 5575 4850</strong> · Ben@zorayagroup.com</p></div><div class="contact-links"><a class="btn primary" href="https://wa.me/85255754850?text=Hello%20ZORAYA%20GROUP%2C%20I%20would%20like%20to%20discuss%20a%20project.">WhatsApp Us ↗</a><a class="btn" href="mailto:Ben@zorayagroup.com?subject=ZORAYA%20GROUP%20Project%20Enquiry">Email Enquiry ↗</a></div></div></section>
+
+<section class="home-sector-band" aria-label="Project sectors">
+  <div class="wrap home-sector-inner">
+    <span>Hospitality</span><i></i><span>Private residences</span><i></i><span>Developments</span><i></i><span>Workplaces</span>
+  </div>
+</section>
+
+<section class="section white home-sectors" id="sectors">
+  <div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">Projects We Support</div><h2>One coordinated approach.<br>Across every sector.</h2></div><p>We shape the furnishing and supply plan around the brief, specifications, quantities, budget framework and delivery programme.</p></div>
+    <div class="sectors">
+      <a class="sector" href="/hotels.html"><div><small>01 / Hospitality</small><h3>Hotels &amp; Resorts</h3><p>Guest rooms, suites, lobbies, restaurants and public areas.</p></div></a>
+      <a class="sector" href="/palaces.html"><div><small>02 / Private Estates</small><h3>Palaces &amp; Villas</h3><p>Considered furnishing packages for distinctive residences.</p></div></a>
+      <a class="sector" href="/apartment-projects.html"><div><small>03 / Developments</small><h3>Apartment Buildings</h3><p>Multiple units, shared spaces and phased furnishing programmes.</p></div></a>
+      <a class="sector" href="/office-projects.html"><div><small>04 / Commercial</small><h3>Office Projects</h3><p>Workplaces, boardrooms, reception and executive spaces.</p></div></a>
+    </div>
+    <p class="fineprint">Sector panels are design illustrations, not photographs of completed ZORAYA GROUP projects.</p>
+  </div>
+</section>
+
+<section class="section home-process" id="project-process">
+  <div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">What Happens Next</div><h2>A clear journey from brief to delivery.</h2></div><p>You stay informed at each stage. ZORAYA coordinates the agreed scope and the independent specialists appointed for your project.</p></div>
+    <div class="home-steps">
+      <article><b>01</b><h3>Tell us about the project</h3><p>Share your project type, location, requirements, drawings or BOQ if available.</p></article>
+      <article><b>02</b><h3>Review the scope</h3><p>We clarify quantities, specifications, priorities, budget framework and programme.</p></article>
+      <article><b>03</b><h3>Build the right team</h3><p>We identify suitable suppliers and independent specialists for the agreed requirements.</p></article>
+      <article><b>04</b><h3>Review &amp; approve</h3><p>You review and approve quotations, products, materials, samples and specifications before proceeding.</p></article>
+      <article><b>05</b><h3>Follow quality &amp; progress</h3><p>We coordinate supplier follow-up and agreed quality checks against approved requirements.</p></article>
+      <article><b>06</b><h3>Coordinate delivery</h3><p>We plan packing, export, shipment and delivery or installation arrangements where included.</p></article>
+    </div>
+    <p class="home-process-note">The exact services, appointed providers, responsibilities, costs and timelines are confirmed in writing before work begins.</p>
+  </div>
+</section>
+
+<section class="home-capabilities">
+  <div class="wrap home-capabilities-inner">
+    <div><div class="eyebrow">What We Coordinate</div><h2>Everything aligned around your brief.</h2><p>Furniture sourcing · Custom manufacturing coordination · Materials &amp; finishes · Quotations · Quality follow-up · Export &amp; logistics · Installation coordination where agreed.</p></div>
+    <div class="home-network"><strong>One clear point of contact.</strong><span>A broad network of selected independent suppliers and specialist providers — matched to each project's needs.</span></div>
+  </div>
+</section>
+
+<section class="section home-portfolio">
+  <div class="wrap home-portfolio-inner">
+    <div><div class="eyebrow">Project Experience</div><h2>See how our work is presented.</h2><p>Explore selected project highlights and collaborations, with clear attribution and transparent labels for project photography and visualisation references.</p></div>
+    <a class="btn" href="/completed-projects.html">Explore Project Highlights ↗</a>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-inner"><div><div class="eyebrow">Start a Conversation</div><h2>Tell us what your project needs.</h2><p>You do not need every detail finalised. Start with the project type, location and what you are looking to achieve. We can discuss the next steps together.</p><p><strong>+852 5575 4850</strong> · Ben@zorayagroup.com</p></div><div class="contact-links"><a class="btn primary" href="https://wa.me/85255754850?text=Hello%20ZORAYA%20GROUP%2C%20I%20would%20like%20to%20discuss%20a%20project.">WhatsApp Us ↗</a><a class="btn" href="mailto:Ben@zorayagroup.com?subject=ZORAYA%20GROUP%20Project%20Enquiry">Email Enquiry ↗</a></div></div>
+</section>
 </main>
 <footer class="footer"><div class="wrap foot"><div><strong>ZORAYA GROUP LIMITED</strong><br><span>Hong Kong Business Registration No. 73850995</span> · Your Partner for Complete Furniture Project Solutions.</div><div>UAE operating base · UAE &amp; Qatar project enquiries</div><div class="social-links">Follow ZORAYA GROUP: <a href="https://www.linkedin.com/company/zoraya-group/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://www.youtube.com/@ZorayaGroup-b7z" target="_blank" rel="noopener noreferrer">YouTube</a> · <a href="https://www.facebook.com/zorayagroupuae/" target="_blank" rel="noopener noreferrer">Facebook</a></div><div>© 2026 ZORAYA GROUP</div></div><div class="brand-tagline">Your Partner for Complete Furniture Project Solutions.</div></footer>
 <script>
