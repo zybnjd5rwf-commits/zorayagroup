@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.zorayagroup.com/sitemap.xml
+Sitemap: https://zorayagroup.com/sitemap.xml
