@@ -568,3 +568,14 @@ These live settings require explicit approval before any changes are made. The p
 - Requested recovered ZIP comparison remains blocked by the missing archive.
 - Actual deployed desktop/mobile review and live contact click-through remain blocked by Cloudflare Access authentication; source presence alone is not a live click test.
 - Exact apex/www redirect behavior still requires a fresh read-only HTTP response-chain check before any release decision.
+
+
+### 5 December post-deployment verification
+- GitHub confirms the preview branch head is `a9e4860e67d9865bb366c046d9f60728653fa878`; the comparison with `main` is diverged, 251 commits ahead and 95 behind (merge base `3295a6439d7d82c84401213e45959aca49b41cf5`). No merge or rebase was performed.
+- Re-audited all 13 HTML pages from the branch after the Services update. Every page has exactly one title, meta description, canonical link, H1 and viewport declaration; all include preview noindex metadata, approved tagline, existing WebP logo, PNG and WebP favicon references, WhatsApp/email hrefs and responsive menu markup. Contact alone contains the telephone href.
+- The new Quality Assurance & Production Follow-up section is present in `services.html`; the updated file blob is `9a3712f7fb5e3b1ea4539a1baec82caace0789c4`. It covers five checkpoints and explicitly avoids claiming independent certification without appointment.
+- Cloudflare deployment for documentation commit `a9e4860e67d9865bb366c046d9f60728653fa878` completed successfully: deployment `86b04e74-d807-4d88-b2c5-53871b9f0c9e`; queued, initialize, clone, build and deploy stages all report success. The previous Services-content commit `2c41714a0ad46a51e8453a2bb768c20cfbb8a888` also has a successful deployment `5714cbcb-c836-4c5e-a574-6f99fc7f3f56`. Preview alias remains `https://website-restoration-preview.zorayagroup-site.pages.dev/`.
+- Read-only Browser Rendering checks on this run were rate-limited (HTTP 429) for the preview alias and apex host; do not infer their status from that attempt. The www production host returned HTTP 200 directly. No redirect setting was changed and apex/www redirect behavior is not fully verified in this run.
+- No authenticated visual review of the Access-protected preview or live contact click-through was completed. These remain release blockers.
+- The requested website ZIP remains absent from the full Library ZIP inventory and active container. The exact original logo PNG was retrieved and inspected, but the repository still uses the existing 180 × 120 WebP derivative; no original PNG upload is claimed.
+- No production branch, production deployment, DNS, SSL/TLS, Access, security or redirect configuration was changed.
