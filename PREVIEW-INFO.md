@@ -579,3 +579,9 @@ These live settings require explicit approval before any changes are made. The p
 - No authenticated visual review of the Access-protected preview or live contact click-through was completed. These remain release blockers.
 - The requested website ZIP remains absent from the full Library ZIP inventory and active container. The exact original logo PNG was retrieved and inspected, but the repository still uses the existing 180 × 120 WebP derivative; no original PNG upload is claimed.
 - No production branch, production deployment, DNS, SSL/TLS, Access, security or redirect configuration was changed.
+
+
+### 5 December visual source-rendering check
+- Used Cloudflare Browser Rendering to render the updated Services HTML source (retrieved from `website-restoration-preview`) at a mobile viewport of 390 × 844. The new Quality Assurance & Production Follow-up section rendered as a single-column stack; all five cards and the scope note were visible, with no apparent horizontal clipping in the captured section.
+- This is a source-rendered layout check, not an authenticated Pages deployment check. The preview alias itself was confirmed to redirect with HTTP 302 to the Cloudflare Access sign-in page (final rendered response HTTP 200, title “Sign in ・ Cloudflare Access”). It is not possible to inspect the deployed page without an authenticated session.
+- A separate desktop screenshot attempt at 1440 × 900 was rate-limited by Cloudflare Browser Rendering (HTTP 429); no desktop visual pass is claimed from that attempt.
