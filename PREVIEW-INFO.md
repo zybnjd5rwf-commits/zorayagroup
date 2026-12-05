@@ -543,3 +543,28 @@ These live settings require explicit approval before any changes are made. The p
 - The latest preview branch deployment is older than the newest deployments on the separate finish branch. The current restoration branch alias remains the correct review target. The preview alias could not be loaded by the unauthenticated browser inspection service; authenticated desktop/mobile rendering and live contact click-through remain unverified.
 - Cloudflare project production branch remains `main`; production custom domains `zorayagroup.com` and `www.zorayagroup.com` are active. No production code, DNS, SSL/TLS, security, Access or redirect settings were changed.
 - This QA run made no website source, asset, branch or deployment changes; it records verified state and outstanding blockers only.
+
+
+## Restoration build — 5 December 2026
+
+### Preview-only content improvement
+- Updated `services.html` on `website-restoration-preview` with a new **Quality Assurance & Production Follow-up** section, based on the current ZORAYA company profile.
+- The section explains five practical checkpoints: approved information; materials and finishes; production follow-up (including photo/video updates where agreed); pre-shipment review; and resolution/after-delivery support for verified non-conformities.
+- Scope note makes clear that inspection method, reporting, acceptance criteria and third-party inspection are agreed per project; it does not imply independent certification unless specifically appointed.
+- Existing service scope and separate-provider language remain intact. MD Interior Design & Trading remains an independent business, not owned by or part of ZORAYA.
+
+### Exact artwork and recovered archive
+- Located and materialized the original Library artwork `Zoraya Group Luxury Marble Logo(1).png` to `/mnt/data/files/Zoraya Group Luxury Marble Logo(1).png` for direct inspection. Verified PNG, 1536 × 1024, RGBA, 3,025,511 bytes; SHA-256 `fb1a26cf5a3d427f589544e468fb0c8924c187bcbd1b0d60b7c2be27cade18c8`. Visually inspected; original bytes unchanged.
+- The GitHub integration exposes a binary-capable Git blob operation, but this run did not transmit the local file bytes into GitHub. The site still references the existing `images/zoraya-logo.webp`; do not claim the original PNG is deployed.
+- Rechecked the full Library ZIP inventory and `/mnt/data/files`: the requested `Zoraya-Group-Website-Updated.zip` is absent. Only `ZORAYA_Palace_Website_Images_4.zip` and its duplicate are present. No recovered-website archive comparison is claimed.
+
+### Repository and Cloudflare state
+- Repository: `zybnjd5rwf-commits/zorayagroup`; target branch: `website-restoration-preview`; production branch remains `main`.
+- At the start of this run the preview branch head was `ebd735a935955dc63a8eb1ca6848e32a54a737be`. The latest deployment visible in Cloudflare for that branch was `373e7b88-e853-43fc-8928-5183c2c44687`, with successful deployment stage. The separate `website-finish-private-preview` branch has its own later deployments and was not modified.
+- This run's source change is committed only to the restoration preview branch. The next branch push should trigger a preview deployment; verify the new deployment record before claiming it is live.
+- Production branch, deployment, DNS, SSL/TLS, Access, security and redirects were not changed.
+
+### Remaining verification
+- Requested recovered ZIP comparison remains blocked by the missing archive.
+- Actual deployed desktop/mobile review and live contact click-through remain blocked by Cloudflare Access authentication; source presence alone is not a live click test.
+- Exact apex/www redirect behavior still requires a fresh read-only HTTP response-chain check before any release decision.
