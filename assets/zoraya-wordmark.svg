@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 88" role="img" aria-labelledby="title">
+  <title id="title">ZORAYA GROUP</title>
+  <rect x="2" y="6" width="76" height="76" rx="10" fill="#20211f"/>
+  <path d="M17 22h46v9L31 60h32v9H17v-9l32-29H17z" fill="#b4935b"/>
+  <text x="92" y="43" fill="#20211f" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="1.8">ZORAYA</text>
+  <text x="94" y="66" fill="#b4935b" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" letter-spacing="6">GROUP</text>
+</svg>
