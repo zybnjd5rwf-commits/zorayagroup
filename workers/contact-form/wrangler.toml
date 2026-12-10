@@ -1,0 +1,17 @@
+name = "zoraya-contact-form"
+main = "index.js"
+compatibility_date = "2026-12-10"
+workers_dev = false
+
+[[send_email]]
+name = "EMAIL"
+destination_address = "ben@zorayagroup.com"
+allowed_sender_addresses = ["website@forms.zorayagroup.com"]
+
+[[routes]]
+pattern = "zorayagroup.com/api/contact*"
+zone_name = "zorayagroup.com"
+
+[[routes]]
+pattern = "www.zorayagroup.com/api/contact*"
+zone_name = "zorayagroup.com"
