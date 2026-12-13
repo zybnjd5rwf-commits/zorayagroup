@@ -1,5 +1,5 @@
 const allowedOrigins = new Set(["https://zorayagroup.com", "https://www.zorayagroup.com"]);
-const projectTypes = new Set(["Hotel", "Resort or leisure development", "Apartment building / residential development", "Palace or luxury residence", "Villa", "Office or workplace", "Other commercial project"]);
+const projectTypes = new Set(["Hotel", "Resort or leisure property", "Commercial apartment building", "Palace or luxury residence", "Villa", "Office or workplace", "Other commercial project"]);
 const reply = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", "x-content-type-options": "nosniff" } });
 const clean = (value, max) => typeof value === "string" ? value.trim().slice(0, max) : "";
 const escapeHtml = (value) => value.replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" })[char]);
