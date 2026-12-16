@@ -10,7 +10,7 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site-polish.css">
 <script src="/assets/site.js" defer></script>
 <style>
@@ -23,6 +23,8 @@ img{display:block;max-width:100%;height:auto}
 .wrap{width:min(1240px,91%);margin:auto}
 .eyebrow{font-size:11px;line-height:1.5;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
 .top.site-header nav a[aria-current="page"]{color:var(--gold-label)}
+.pf-eyebrow-row{display:flex;align-items:center;flex-wrap:wrap;gap:5px 14px}
+.pf-arabic{font-family:'Amiri',serif;font-size:27px;line-height:1.05;color:var(--gold-soft);font-weight:400}
 .pf-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:47px;padding:13px 20px;border:1px solid var(--gold);font-size:11px;line-height:1.3;letter-spacing:.12em;text-transform:uppercase;font-weight:700;transition:background-color .2s ease,color .2s ease,border-color .2s ease,transform .2s ease}
 .pf-btn:hover{transform:translateY(-2px)}
 .pf-btn.gold{background:var(--gold);color:#181916}
@@ -50,7 +52,7 @@ img{display:block;max-width:100%;height:auto}
 .pf-value{padding:clamp(72px,8vw,108px) 0 clamp(58px,6vw,82px);background:var(--cream)}
 .pf-value .eyebrow{color:var(--gold-label)}
 .pf-value-head{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(300px,.78fr);gap:clamp(30px,6vw,86px);align-items:end;margin-bottom:clamp(32px,4vw,44px)}
-.pf-value h2{font:500 clamp(40px,4.6vw,64px)/1.08 'Playfair Display',serif;letter-spacing:-.025em;margin:15px 0 0;text-wrap:balance}
+.pf-value h2{font:500 clamp(40px,4.4vw,61px)/1.08 'Playfair Display',serif;letter-spacing:-.025em;margin:15px 0 0;text-wrap:balance}
 .pf-value h2 em{color:var(--gold-heading);font-weight:500}
 .pf-value-head>p{font-size:15.5px;line-height:1.84;color:var(--muted);margin:0}
 .pf-save-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
@@ -178,7 +180,8 @@ img{display:block;max-width:100%;height:auto}
  .pf-hero{padding:64px 0 68px}
  .pf-hero:before{background-position:69% center}
  .pf-hero:after{background:linear-gradient(180deg,rgba(15,14,12,.94) 0%,rgba(15,14,12,.9) 48%,rgba(15,14,12,.76) 100%)}
- .pf-hero h1{font-size:clamp(43px,12.3vw,55px);margin:19px 0 23px}
+ .pf-hero h1{font-size:clamp(40px,11vw,50px);margin:19px 0 23px}
+ .pf-hero h1 em{width:auto;margin-left:.02em}
  .pf-hero-lead{font-size:19px}
  .pf-hero-note{font-size:14px}
  .pf-hero .pf-actions,.pf-cta-actions{width:100%}
@@ -234,11 +237,11 @@ img{display:block;max-width:100%;height:auto}
 <section class="pf-hero">
   <div class="wrap">
     <div class="pf-hero-copy">
-      <div class="eyebrow">Zoraya Group · Private Worlds · Concept Series 01</div>
-      <h1>Beautiful spaces. <em>Smarter projects.</em></h1>
-      <p class="pf-hero-lead">Furniture sourcing, door-to-door delivery and installation for luxury villas, palaces and boutique hotels — and a practical look at how one coordinated partner saves you time and protects your budget.</p>
-      <p class="pf-hero-note">Three imagined spaces. One coordinated partner from brief to finished space.</p>
-      <div class="pf-actions"><a class="pf-btn gold" href="#value">See how we save you time ↓</a><a class="pf-btn ghost" href="/assets/portfolio/ZORAYA-Private-Worlds-Concept-Portfolio-2026.pdf" download>Download portfolio · PDF ↗</a></div>
+      <div class="pf-eyebrow-row"><span class="pf-arabic" lang="ar" dir="rtl">عوالم خاصة</span><span class="eyebrow">ZORAYA GROUP · PRIVATE WORLDS · PRIVATE CLIENT PORTFOLIO</span></div>
+      <h1>Beautiful spaces. <em>Beautifully delivered.</em></h1>
+      <p class="pf-hero-lead">Furniture sourcing, door-to-door delivery and installation for exceptional villas, palaces and boutique hotels across the UAE and Qatar — with one discreet point of contact from brief to finished space.</p>
+      <p class="pf-hero-note">Three imagined spaces. A private client standard of care.</p>
+      <div class="pf-actions"><a class="pf-btn gold" href="#value">Discover the private client advantage ↓</a><a class="pf-btn ghost" href="/assets/portfolio/ZORAYA-Private-Worlds-Concept-Portfolio-2026.pdf" download>Download portfolio · PDF ↗</a></div>
       <div class="pf-stamp">Illustrative concept studies · Not delivered projects</div>
     </div>
   </div>
@@ -247,14 +250,14 @@ img{display:block;max-width:100%;height:auto}
 <section class="pf-value" id="value" aria-labelledby="pf-value-heading">
   <div class="wrap">
     <div class="pf-value-head">
-      <div><div class="eyebrow">How ZORAYA saves you time and money</div><h2 id="pf-value-heading">Less chasing. <em>More control.</em></h2></div>
-      <p>From sourcing and specification to door-to-door delivery and installation, a furnishing project touches dozens of choices and suppliers. We bring them into one clear process, so your team spends less time coordinating and more time making the decisions that matter.</p>
+      <div><div class="eyebrow">The private client advantage</div><h2 id="pf-value-heading">Your time is precious. <em>So is your investment.</em></h2></div>
+      <p>In the Gulf, a home is where generosity is expressed. A majlis welcomes; a long table gathers; a private wing restores. From sourcing and specification to door-to-door delivery and installation, we bring every detail into one discreet process — protecting your time and your investment.</p>
     </div>
     <div class="pf-save-grid">
-      <article class="pf-save"><div class="pf-save-top"><span class="pf-save-index">01</span><h3>Save time</h3></div><p class="pf-save-lead">One point of contact. Fewer handoffs. A process that keeps moving.</p><div class="pf-save-list"><div class="pf-save-item"><h4>One partner, not a chain of suppliers</h4><p>We coordinate sourcing, quotations, samples, production follow-up, delivery and installation — so your team is not chasing every factory, showroom and fitter.</p></div><div class="pf-save-item"><h4>Decisions organised for approval</h4><p>We turn the brief into clear product, finish and sample options, making it easier for your team to choose and move forward.</p></div><div class="pf-save-item"><h4>Door-to-door delivery &amp; installation</h4><p>We coordinate order sequencing, delivery and installation around your readiness — so goods arrive where they are needed and are ready to use.</p></div></div></article>
-      <article class="pf-save money"><div class="pf-save-top"><span class="pf-save-index">02</span><h3>Save money</h3></div><p class="pf-save-lead">Clear choices earlier. Less waste later.</p><div class="pf-save-list"><div class="pf-save-item"><h4>Budget-aware sourcing</h4><p>We match products and finishes to the brief, quality and budget — and put practical alternatives forward before specifications are locked.</p></div><div class="pf-save-item"><h4>Mistakes caught before they cost more</h4><p>Samples, specifications and agreed pre-shipment checks help identify issues before production or shipping turns a small correction into an expensive one.</p></div><div class="pf-save-item"><h4>Smarter consolidation</h4><p>Where practical, we combine orders and plan container loading to reduce fragmented freight, unnecessary handling and excess stock.</p></div></div></article>
+      <article class="pf-save"><div class="pf-save-top"><span class="pf-save-index">01</span><h3>Time, respected.</h3></div><p class="pf-save-lead">One discreet point of contact. Fewer handoffs. A process that keeps moving.</p><div class="pf-save-list"><div class="pf-save-item"><h4>One partner, not a chain of suppliers</h4><p>We coordinate sourcing, quotations, samples, production follow-up, delivery and installation — so your team is not chasing every factory, showroom and fitter.</p></div><div class="pf-save-item"><h4>Decisions organised for approval</h4><p>We turn the brief into clear product, finish and sample options, making it easier for your team to choose and move forward.</p></div><div class="pf-save-item"><h4>Door-to-door delivery &amp; installation</h4><p>We coordinate order sequencing, delivery and installation around your readiness — so goods arrive where they are needed and are ready to use.</p></div></div></article>
+      <article class="pf-save money"><div class="pf-save-top"><span class="pf-save-index">02</span><h3>Money, protected.</h3></div><p class="pf-save-lead">Clear choices earlier. No costly surprises later.</p><div class="pf-save-list"><div class="pf-save-item"><h4>Investment-minded sourcing</h4><p>We match products and finishes to the brief, quality and budget — and put considered alternatives forward before specifications are locked.</p></div><div class="pf-save-item"><h4>Mistakes caught before they cost more</h4><p>Samples, specifications and agreed pre-shipment checks help identify issues before production or shipping turns a small correction into an expensive one.</p></div><div class="pf-save-item"><h4>Smarter consolidation</h4><p>Where practical, we combine orders and plan container loading to reduce fragmented freight, unnecessary handling and excess stock.</p></div></div></article>
     </div>
-    <div class="pf-value-foot"><p>We do not promise a fixed saving on every project. We promise a clearer process, built to reduce avoidable cost and delay.</p><a class="pf-value-link" href="/services.html">See how our services work ↗</a></div>
+    <div class="pf-value-foot"><p>Every project is different. We do not promise a fixed saving; we do promise a more considered process — one designed to protect your time and avoid unnecessary cost.</p><a class="pf-value-link" href="/services.html">See how our services work ↗</a></div>
     <div class="pf-about"><div class="eyebrow">A note on this series</div><p><strong>Private Worlds is illustrative.</strong> The villa, palace and hotel that follow are imagined briefs — not client commissions, delivered projects or current availability. Photography is reference imagery and every detail is illustrative. What is real is the approach: a considered eye, a clear process and one partner who keeps the details moving.</p></div>
     <nav class="pf-series" aria-label="Concept chapters">
       <a href="#villa"><span class="series-no">01</span><strong>The Courtyard Villa</strong><small>Private villa</small></a>
@@ -332,7 +335,7 @@ img{display:block;max-width:100%;height:auto}
 
 <section class="pf-cta" aria-labelledby="pf-cta-title">
   <div class="wrap pf-cta-grid">
-    <div><div class="eyebrow">Begin a conversation</div><h2 id="pf-cta-title">Less friction.<br><em>More certainty.</em></h2><p>Tell us what you are planning and where the pressure is — time, budget, quality or all three. From sourcing and specification to door-to-door delivery and installation, we will show you how one coordinated partner can make the next steps easier.</p></div>
+    <div><div class="eyebrow">Begin a conversation</div><h2 id="pf-cta-title">Your next address deserves<br><em>this level of care.</em></h2><p>Tell us what you are planning and where the pressure is — time, budget, quality or all three. From sourcing and specification to door-to-door delivery and installation, we will show how one discreet partner can make every next step easier.</p></div>
     <div><div class="pf-cta-actions"><a class="pf-btn gold" href="/contact.html">Discuss your project ↗</a><a class="pf-btn dark-outline" href="/assets/portfolio/ZORAYA-Private-Worlds-Concept-Portfolio-2026.pdf" download>Download the portfolio · PDF ↗</a></div><p class="pf-cta-more">Prefer to see real work? <a href="/completed-projects.html">View our selected project experience ↗</a></p><p class="pf-cta-disclaimer">Private Worlds is an illustrative concept series created by ZORAYA GROUP. It is not a record of delivered projects. Reference photography does not depict ZORAYA work, products or completed installations.</p></div>
   </div>
 </section>
