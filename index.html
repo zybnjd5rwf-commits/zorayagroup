@@ -72,10 +72,10 @@ img{display:block;max-width:100%;height:auto}
 /* Focus sectors */
 .focus-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .focus-card{position:relative;display:flex;flex-direction:column;min-height:375px;overflow:hidden;isolation:isolate;background:#2a261f;color:#fff}
-.focus-card img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
-.focus-card:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(15,15,14,.2) 0%,rgba(15,15,14,.62) 48%,rgba(15,15,14,.96) 100%)}
+.focus-card img{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
+.focus-card:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(15,15,14,.2) 0%,rgba(15,15,14,.62) 48%,rgba(15,15,14,.96) 100%)}
 .focus-card:hover img{transform:scale(1.035)}
-.focus-body{margin-top:auto;padding:23px 22px 22px}
+.focus-body{position:relative;z-index:2;margin-top:auto;padding:23px 22px 22px}
 .focus-body small{display:block;font-size:10px;line-height:1.5;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-soft);font-weight:600;text-shadow:0 1px 8px rgba(0,0,0,.6)}
 .focus-body h3{font:500 clamp(24px,2.15vw,30px)/1.13 'Playfair Display',serif;margin:9px 0 8px}
 .focus-body p{font-size:13px;line-height:1.7;color:#ebe6de;margin:0}
@@ -226,11 +226,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <section class="home-section paper" id="sectors">
   <div class="wrap">
-    <div class="home-head"><div><div class="eyebrow">Where we help</div><h2>One furnishing partner.<br>Four kinds of project.</h2></div><p>We shape the furniture package around the space, the quantities and the handover date — from a single residence to an entire building.</p></div>
+    <div class="home-head"><div><div class="eyebrow">Where we help</div><h2>One furnishing partner.<br>Four kinds of project.</h2></div><p>We shape the furniture supply scope around the rooms, quantities and delivery schedule — from a single residence to a complete apartment building.</p></div>
     <div class="focus-grid">
       <article class="focus-card">
         <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&amp;fit=crop&amp;w=800&amp;q=80" width="800" height="600" loading="lazy" alt="Illustrative reference: contemporary apartment living space">
-        <div class="focus-body"><small>01 / Multi-unit residential</small><h3>Apartment buildings</h3><p>A consistent package across units, floors and shared amenities, with delivery phased around your handover programme.</p><div class="focus-links"><a href="/apartment-projects.html">Explore apartment projects ↗</a></div></div>
+        <div class="focus-body"><small>01 / Multi-unit residential</small><h3>Apartment building furniture</h3><p>Furniture for units, floors and shared amenities — a consistent package supplied and delivered in phases around your schedule.</p><div class="focus-links"><a href="/apartment-projects.html">Explore apartment projects ↗</a></div></div>
       </article>
       <article class="focus-card">
         <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&amp;fit=crop&amp;w=800&amp;q=80" width="800" height="600" loading="lazy" alt="Illustrative reference: classic hotel guest bedroom">
