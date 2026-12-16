@@ -36,29 +36,44 @@ img{display:block;max-width:100%;height:auto}
 .pf-hero{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:min(84vh,820px);padding:clamp(72px,8vw,108px) 0;background:var(--night);color:var(--cream)}
 .pf-hero:before{content:"";position:absolute;inset:0;z-index:-2;background:url("/assets/portfolio/villa-hero.jpg") 64% center/cover no-repeat}
 .pf-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(15,14,12,.985) 0%,rgba(15,14,12,.94) 34%,rgba(15,14,12,.66) 59%,rgba(15,14,12,.18) 88%,rgba(15,14,12,.18) 100%)}
-.pf-hero-copy{max-width:710px}
+.pf-hero-copy{max-width:850px}
 .pf-hero .eyebrow{color:var(--gold-soft);letter-spacing:.17em}
-.pf-hero h1{font:500 clamp(74px,8.8vw,132px)/.87 'Playfair Display',serif;letter-spacing:-.045em;margin:23px 0 31px;text-wrap:balance}
+.pf-hero h1{font:500 clamp(62px,6.75vw,98px)/.94 'Playfair Display',serif;letter-spacing:-.04em;margin:22px 0 28px;text-wrap:balance}
 .pf-hero h1 em{display:block;width:max-content;color:var(--gold-soft);font-weight:500;margin-left:.06em;padding-right:.08em}
-.pf-hero-lead{font:400 clamp(19px,1.75vw,24px)/1.5 'Playfair Display',serif;color:#f4f0e8;max-width:620px;margin:0 0 12px}
+.pf-hero-lead{font:400 clamp(19px,1.7vw,23px)/1.52 'Playfair Display',serif;color:#f4f0e8;max-width:690px;margin:0 0 12px}
 .pf-hero-note{font-size:15px;line-height:1.75;color:#c9c2b6;max-width:545px;margin:0}
 .pf-hero .pf-actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:29px}
 .pf-stamp{display:inline-flex;align-items:center;gap:10px;margin-top:25px;padding:10px 14px;border:1px solid rgba(216,185,128,.5);color:#ead9bb;font-size:9.5px;line-height:1.5;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
 .pf-stamp:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold-soft);flex:0 0 auto}
 
 /* Series introduction */
-.pf-intro{padding:clamp(74px,8vw,112px) 0 clamp(62px,7vw,90px);background:var(--cream)}
-.pf-intro-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(300px,.82fr);gap:clamp(36px,7vw,96px);align-items:start}
-.pf-intro .eyebrow{color:var(--gold-label)}
-.pf-intro h2{font:500 clamp(40px,4.6vw,64px)/1.09 'Playfair Display',serif;letter-spacing:-.025em;margin:16px 0 0;text-wrap:balance}
-.pf-intro h2 em{display:block;color:var(--gold-heading);font-weight:500}
-.pf-intro-body{padding-top:29px}
-.pf-intro-body p{font-size:15.5px;line-height:1.85;color:var(--muted);margin:0}
-.pf-intro-body p+p{margin-top:15px}
-.pf-real{border-top:1px solid var(--line);margin-top:25px;padding-top:22px}
-.pf-real small{display:block;color:var(--gold-label);font-size:10px;line-height:1.6;letter-spacing:.17em;text-transform:uppercase;font-weight:700;margin-bottom:8px}
-.pf-real p{font-size:15px;line-height:1.8;color:var(--ink);margin:0}
-.pf-series{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:clamp(46px,6vw,70px)}
+.pf-value{padding:clamp(72px,8vw,108px) 0 clamp(58px,6vw,82px);background:var(--cream)}
+.pf-value .eyebrow{color:var(--gold-label)}
+.pf-value-head{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(300px,.78fr);gap:clamp(30px,6vw,86px);align-items:end;margin-bottom:clamp(32px,4vw,44px)}
+.pf-value h2{font:500 clamp(40px,4.6vw,64px)/1.08 'Playfair Display',serif;letter-spacing:-.025em;margin:15px 0 0;text-wrap:balance}
+.pf-value h2 em{color:var(--gold-heading);font-weight:500}
+.pf-value-head>p{font-size:15.5px;line-height:1.84;color:var(--muted);margin:0}
+.pf-save-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pf-save{--card-fg:var(--ink);--card-muted:#625c53;--card-line:#d6cdbd;--card-accent:#7a5a21;position:relative;background:var(--paper);color:var(--card-fg);border:1px solid var(--line);border-top:2px solid var(--gold);padding:clamp(25px,3vw,38px);display:flex;flex-direction:column}
+.pf-save.money{--card-fg:#f3efe6;--card-muted:#bcb5a9;--card-line:#3b352d;--card-accent:#d8b980;background:#191815;border-color:#2d2922;border-top-color:#a58c65}
+.pf-save-top{display:flex;align-items:baseline;gap:16px;border-bottom:1px solid var(--card-line);padding-bottom:17px;margin-bottom:20px}
+.pf-save-index{font:400 22px/1.2 'Playfair Display',serif;color:var(--card-accent)}
+.pf-save h3{font:500 clamp(35px,3.6vw,48px)/1.1 'Playfair Display',serif;letter-spacing:-.02em;margin:0;color:var(--card-fg)}
+.pf-save-lead{font:italic 400 clamp(19px,1.75vw,24px)/1.45 'Playfair Display',serif;color:var(--card-fg);margin:0 0 19px;max-width:520px}
+.pf-save-item{padding:16px 0 17px;border-top:1px solid var(--card-line)}
+.pf-save-item:first-child{border-top:0;padding-top:0}
+.pf-save-item:last-child{padding-bottom:0}
+.pf-save-item h4{font-size:11px;line-height:1.6;letter-spacing:.145em;text-transform:uppercase;color:var(--card-accent);font-weight:700;margin:0 0 6px}
+.pf-save-item p{font-size:14px;line-height:1.76;color:var(--card-muted);margin:0}
+.pf-value-foot{display:flex;justify-content:space-between;align-items:center;gap:24px 48px;flex-wrap:wrap;margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
+.pf-value-foot p{font:italic 400 clamp(19px,1.8vw,24px)/1.5 'Playfair Display',serif;color:var(--ink);margin:0;max-width:830px}
+.pf-value-link{color:var(--gold-label);font-size:10.5px;line-height:1.6;letter-spacing:.13em;text-transform:uppercase;font-weight:700;white-space:nowrap;border-bottom:1px solid rgba(122,90,33,.42);padding-bottom:3px}
+.pf-value-link:hover{color:var(--ink);border-color:var(--ink)}
+.pf-about{margin-top:clamp(44px,5.4vw,64px);padding-top:23px;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(180px,.38fr) minmax(0,1fr);gap:18px 48px;align-items:start}
+.pf-about .eyebrow{padding-top:3px}
+.pf-about p{font-size:14px;line-height:1.82;color:var(--muted);margin:0;max-width:860px}
+.pf-about strong{color:var(--ink);font-weight:600}
+.pf-series{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:clamp(29px,4vw,42px)}
 .pf-series a{position:relative;padding:22px 24px 23px 0;display:grid;grid-template-columns:auto 1fr;column-gap:16px;align-items:start;transition:color .2s ease}
 .pf-series a+a{border-left:1px solid var(--line);padding-left:25px}
 .pf-series .series-no{font:400 24px/1.2 'Playfair Display',serif;color:var(--gold-heading);grid-row:1/3}
@@ -104,6 +119,11 @@ img{display:block;max-width:100%;height:auto}
 .pf-direction-item h4{font-size:11px;line-height:1.6;letter-spacing:.15em;text-transform:uppercase;color:var(--fg);margin:1px 0 6px;font-weight:700}
 .pf-direction-item p{font-size:14px;line-height:1.76;color:var(--muted);margin:0}
 
+/* Value note within each concept */
+.pf-saving{display:grid;grid-template-columns:minmax(175px,.32fr) minmax(0,1fr);gap:12px 40px;align-items:start;margin-top:19px;padding:19px 0 19px 21px;border-left:2px solid var(--accent);background:linear-gradient(90deg,var(--panel),transparent 82%)}
+.pf-saving span{font-size:10px;line-height:1.65;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700;padding-top:4px}
+.pf-saving p{font:italic 400 clamp(19px,1.8vw,24px)/1.48 'Playfair Display',serif;color:var(--fg);margin:0;max-width:860px}
+
 /* Gallery */
 .pf-gallery{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;margin-top:14px}
 .pf-gallery figure{position:relative;margin:0;overflow:hidden;background:#2a261f}
@@ -140,14 +160,17 @@ img{display:block;max-width:100%;height:auto}
 @media(max-width:1020px){
  .pf-hero{min-height:0;padding:82px 0 88px}
  .pf-hero:after{background:linear-gradient(90deg,rgba(15,14,12,.98) 0%,rgba(15,14,12,.92) 42%,rgba(15,14,12,.58) 76%,rgba(15,14,12,.38) 100%)}
- .pf-intro-grid{grid-template-columns:minmax(0,1fr);gap:27px}
- .pf-intro-body{padding-top:0;max-width:700px}
+ .pf-value-head{grid-template-columns:minmax(0,1fr);align-items:start;gap:16px}
+ .pf-value-head>p{max-width:700px}
+ .pf-save-grid{grid-template-columns:minmax(0,1fr)}
+ .pf-about{grid-template-columns:minmax(0,1fr);gap:10px}
  .pf-chapter-head{grid-template-columns:auto minmax(0,1fr)}
  .pf-tag{grid-column:2;justify-self:start;margin-top:0}
  .pf-story-layout{grid-template-columns:minmax(0,1fr);gap:31px}
  .pf-brief{max-width:640px}
  .pf-direction{grid-template-columns:1fr;gap:28px}
  .pf-palette{margin-top:17px}
+ .pf-saving{grid-template-columns:1fr;gap:6px}
  .pf-cta-grid{grid-template-columns:1fr;gap:29px}
 }
 @media(max-width:680px){
@@ -155,13 +178,17 @@ img{display:block;max-width:100%;height:auto}
  .pf-hero{padding:64px 0 68px}
  .pf-hero:before{background-position:69% center}
  .pf-hero:after{background:linear-gradient(180deg,rgba(15,14,12,.94) 0%,rgba(15,14,12,.9) 48%,rgba(15,14,12,.76) 100%)}
- .pf-hero h1{font-size:clamp(60px,18vw,84px);margin:19px 0 25px}
+ .pf-hero h1{font-size:clamp(43px,12.3vw,55px);margin:19px 0 23px}
  .pf-hero-lead{font-size:19px}
  .pf-hero-note{font-size:14px}
  .pf-hero .pf-actions,.pf-cta-actions{width:100%}
  .pf-btn{flex:1 1 100%}
  .pf-stamp{font-size:8.9px;letter-spacing:.125em;align-items:flex-start;line-height:1.65}
- .pf-intro h2{font-size:clamp(36px,10vw,48px)}
+ .pf-value h2{font-size:clamp(37px,10.3vw,50px)}
+ .pf-save{padding:25px 20px 27px}
+ .pf-save-lead{font-size:21px}
+ .pf-value-foot{align-items:flex-start;flex-direction:column;gap:17px}
+ .pf-value-link{white-space:normal}
  .pf-series{grid-template-columns:1fr}
  .pf-series a{padding:16px 0 17px}
  .pf-series a+a{border-left:0;border-top:1px solid var(--line);padding-left:0}
@@ -177,6 +204,7 @@ img{display:block;max-width:100%;height:auto}
  .pf-direction{padding:23px 19px 24px}
  .pf-direction h3{font-size:31px}
  .pf-direction-item{grid-template-columns:33px minmax(0,1fr);gap:8px;padding:15px 0}
+ .pf-saving{padding:16px 0 16px 16px}
  .pf-gallery,.pf-palace .pf-gallery,.pf-hotel .pf-gallery{grid-template-columns:1fr;gap:10px}
  .pf-gallery img,.pf-palace .pf-gallery img,.pf-hotel .pf-gallery img{height:clamp(235px,64vw,360px)}
  .pf-cta{padding:64px 0 68px}
@@ -206,26 +234,28 @@ img{display:block;max-width:100%;height:auto}
 <section class="pf-hero">
   <div class="wrap">
     <div class="pf-hero-copy">
-      <div class="eyebrow">Zoraya Group · Concept Series · Volume 01</div>
-      <h1>Private <em>Worlds.</em></h1>
-      <p class="pf-hero-lead">A furniture and furnishing concept portfolio for a luxury villa, a private palace and a boutique hotel.</p>
-      <p class="pf-hero-note">Three imagined spaces, united by a considered approach to material, proportion and light.</p>
-      <div class="pf-actions"><a class="pf-btn gold" href="#villa">Explore the concepts ↓</a><a class="pf-btn ghost" href="/assets/portfolio/ZORAYA-Private-Worlds-Concept-Portfolio-2026.pdf" download>Download portfolio · PDF ↗</a></div>
+      <div class="eyebrow">Zoraya Group · Private Worlds · Concept Series 01</div>
+      <h1>Beautiful spaces. <em>Smarter projects.</em></h1>
+      <p class="pf-hero-lead">A furniture and furnishing concept portfolio for luxury villas, palaces and boutique hotels — and a practical look at how ZORAYA helps you save time and protect your budget.</p>
+      <p class="pf-hero-note">Three imagined spaces. One coordinated partner from brief to delivery.</p>
+      <div class="pf-actions"><a class="pf-btn gold" href="#value">See how we save you time ↓</a><a class="pf-btn ghost" href="/assets/portfolio/ZORAYA-Private-Worlds-Concept-Portfolio-2026.pdf" download>Download portfolio · PDF ↗</a></div>
       <div class="pf-stamp">Illustrative concept studies · Not delivered projects</div>
     </div>
   </div>
 </section>
 
-<section class="pf-intro" aria-labelledby="pf-intro-heading">
+<section class="pf-value" id="value" aria-labelledby="pf-value-heading">
   <div class="wrap">
-    <div class="pf-intro-grid">
-      <div><div class="eyebrow">A note on this series</div><h2 id="pf-intro-heading">Not a catalogue of what we have done. <em>A study of what we could create.</em></h2></div>
-      <div class="pf-intro-body">
-        <p>Private Worlds is an illustrative concept series by ZORAYA GROUP. It explores how furniture, material and light can give a space its own sense of belonging.</p>
-        <p>The villa, palace and hotel that follow are imagined briefs — not client commissions, delivered projects or current availability. Photography is reference imagery and every detail is illustrative.</p>
-        <div class="pf-real"><small>What is real here</small><p>The approach: listening closely to the brief, curating with restraint and coordinating every detail — from specification and samples to delivery.</p></div>
-      </div>
+    <div class="pf-value-head">
+      <div><div class="eyebrow">How ZORAYA saves you time and money</div><h2 id="pf-value-heading">Less chasing. <em>More control.</em></h2></div>
+      <p>A furnishing package touches dozens of choices and suppliers. We bring them into one clear process, so your team spends less time coordinating and more time making the decisions that matter.</p>
     </div>
+    <div class="pf-save-grid">
+      <article class="pf-save"><div class="pf-save-top"><span class="pf-save-index">01</span><h3>Save time</h3></div><p class="pf-save-lead">One point of contact. Fewer handoffs. A process that keeps moving.</p><div class="pf-save-list"><div class="pf-save-item"><h4>One partner, not a chain of suppliers</h4><p>We coordinate sourcing, quotations, samples, production follow-up and delivery — so your team is not chasing every factory, showroom and forwarder.</p></div><div class="pf-save-item"><h4>Decisions organised for approval</h4><p>We turn the brief into clear product, finish and sample options, making it easier for your team to choose and move forward.</p></div><div class="pf-save-item"><h4>Delivery planned around your site</h4><p>We coordinate order sequencing, freight and phased deliveries around your readiness, so goods arrive when they can be received and installed.</p></div></div></article>
+      <article class="pf-save money"><div class="pf-save-top"><span class="pf-save-index">02</span><h3>Save money</h3></div><p class="pf-save-lead">Clear choices earlier. Less waste later.</p><div class="pf-save-list"><div class="pf-save-item"><h4>Budget-aware sourcing</h4><p>We match products and finishes to the brief, quality and budget — and put practical alternatives forward before specifications are locked.</p></div><div class="pf-save-item"><h4>Mistakes caught before they cost more</h4><p>Samples, specifications and agreed pre-shipment checks help identify issues before production or shipping turns a small correction into an expensive one.</p></div><div class="pf-save-item"><h4>Smarter consolidation</h4><p>Where practical, we combine orders and plan container loading to reduce fragmented freight, unnecessary handling and excess stock.</p></div></div></article>
+    </div>
+    <div class="pf-value-foot"><p>We do not promise a fixed saving on every project. We promise a clearer process, built to reduce avoidable cost and delay.</p><a class="pf-value-link" href="/services.html">See how our services work ↗</a></div>
+    <div class="pf-about"><div class="eyebrow">A note on this series</div><p><strong>Private Worlds is illustrative.</strong> The villa, palace and hotel that follow are imagined briefs — not client commissions, delivered projects or current availability. Photography is reference imagery and every detail is illustrative. What is real is the approach: a considered eye, a clear process and one partner who keeps the details moving.</p></div>
     <nav class="pf-series" aria-label="Concept chapters">
       <a href="#villa"><span class="series-no">01</span><strong>The Courtyard Villa</strong><small>Private villa</small></a>
       <a href="#palace"><span class="series-no">02</span><strong>The Pearl Palace</strong><small>Private palace</small></a>
@@ -250,6 +280,7 @@ img{display:block;max-width:100%;height:auto}
       <div><div class="eyebrow">Furnishing direction</div><h3>Sun-warmed, tactile, unhurried.</h3><div class="pf-palette" aria-label="Concept palette"><span class="pf-swatch"><i style="--sw:#C7B49A"></i>Travertine</span><span class="pf-swatch"><i style="--sw:#E6DDCC"></i>Linen</span><span class="pf-swatch"><i style="--sw:#9B5E39"></i>Saddle</span><span class="pf-swatch"><i style="--sw:#4C3829"></i>Smoked oak</span><span class="pf-swatch"><i style="--sw:#C5972D"></i>Ochre</span></div></div>
       <div class="pf-direction-list"><div class="pf-direction-item"><span class="pf-direction-num">01</span><div><h4>Living</h4><p>Deep lounge seating in linen and saddle leather; a sculptural timber table and a hand-knotted rug.</p></div></div><div class="pf-direction-item"><span class="pf-direction-num">02</span><div><h4>Dining</h4><p>A solid oak table with softly rounded edges, paired with sculptural timber and woven-cane chairs.</p></div></div><div class="pf-direction-item"><span class="pf-direction-num">03</span><div><h4>Primary suite</h4><p>Upholstered comfort in washed linen, low dark-oak bedside pieces and a calm, layered light.</p></div></div></div>
     </div>
+    <div class="pf-saving"><span>Where coordination pays off</span><p>One coordinated package across furniture, lighting, rugs, soft finishes and outdoor pieces means fewer suppliers to brief, fewer orders to reconcile — and fewer deliveries to chase.</p></div>
     <div class="pf-gallery"><figure><img src="/assets/portfolio/villa-open.jpg" width="1400" height="952" loading="lazy" alt="Illustrative reference: open-plan living space with warm timber wall and soft neutral seating"></figure><figure><img src="/assets/portfolio/villa-chair.jpg" width="1400" height="1235" loading="lazy" alt="Illustrative reference: ochre lounge chair beside a brass floor lamp"></figure></div>
     <p class="pf-gallery-note">Reference photography is illustrative and does not depict a ZORAYA project, product or completed installation.</p>
   </div>
@@ -271,6 +302,7 @@ img{display:block;max-width:100%;height:auto}
       <div><div class="eyebrow">Furnishing direction</div><h3>Grand in scale. Intimate in feeling.</h3><div class="pf-palette" aria-label="Concept palette"><span class="pf-swatch"><i style="--sw:#EDE3D2"></i>Pearl</span><span class="pf-swatch"><i style="--sw:#BEB3A1"></i>Oyster</span><span class="pf-swatch"><i style="--sw:#4A3224"></i>Walnut</span><span class="pf-swatch"><i style="--sw:#9B7043"></i>Bronze</span><span class="pf-swatch"><i style="--sw:#1D2C36"></i>Ink</span></div></div>
       <div class="pf-direction-list"><div class="pf-direction-item"><span class="pf-direction-num">01</span><div><h4>Arrival</h4><p>A sculptural console, paired mirrors and a low, generous bench set a tone of calm ceremony.</p></div></div><div class="pf-direction-item"><span class="pf-direction-num">02</span><div><h4>Majlis &amp; lounge</h4><p>Deep, low seating in lustrous neutrals, layered with antique bronze and inky-blue accents.</p></div></div><div class="pf-direction-item"><span class="pf-direction-num">03</span><div><h4>Dining</h4><p>A long walnut table and tailored upholstered chairs, composed for formal dinners and family gatherings alike.</p></div></div></div>
     </div>
+    <div class="pf-saving"><span>Where coordination pays off</span><p>Specification discipline matters most where finishes are elaborate. Agreeing materials and samples early helps avoid costly late changes and protects the look you set out to achieve.</p></div>
     <div class="pf-gallery"><figure><img src="/assets/portfolio/palace-salon.jpg" width="1400" height="2100" loading="lazy" alt="Illustrative reference: gilded salon with chandelier and ornate plasterwork"></figure><figure><img src="/assets/portfolio/palace-dining.jpg" width="1400" height="1867" loading="lazy" alt="Illustrative reference: ornate dining hall with chandeliers and warm archways"></figure></div>
     <p class="pf-gallery-note">Reference photography is illustrative and does not depict a ZORAYA project, product or completed installation.</p>
   </div>
@@ -292,6 +324,7 @@ img{display:block;max-width:100%;height:auto}
       <div><div class="eyebrow">Furnishing direction</div><h3>Warm light. A slower rhythm.</h3><div class="pf-palette" aria-label="Concept palette"><span class="pf-swatch"><i style="--sw:#E8E1D3"></i>Chalk</span><span class="pf-swatch"><i style="--sw:#B78169"></i>Clay</span><span class="pf-swatch"><i style="--sw:#6A4533"></i>Tobacco</span><span class="pf-swatch"><i style="--sw:#D49B3D"></i>Amber</span><span class="pf-swatch"><i style="--sw:#8F6B42"></i>Bronze</span></div></div>
       <div class="pf-direction-list"><div class="pf-direction-item"><span class="pf-direction-num">01</span><div><h4>Arrival &amp; lounge</h4><p>Loose sofas and lounge chairs grouped like rooms within a room, beneath sculptural amber light.</p></div></div><div class="pf-direction-item"><span class="pf-direction-num">02</span><div><h4>Guest suites</h4><p>Quietly upholstered beds, tactile throws, slim bedside lighting and an inviting reading chair.</p></div></div><div class="pf-direction-item"><span class="pf-direction-num">03</span><div><h4>All-day dining</h4><p>Warm timber, banquettes and loose chairs under a dramatic pendant for an easy, social rhythm.</p></div></div></div>
     </div>
+    <div class="pf-saving"><span>Where coordination pays off</span><p>Phased deliveries by floor or room type can reduce double handling and storage pressure — so the opening programme stays on track and the budget is not eaten up by rushed fixes.</p></div>
     <div class="pf-gallery"><figure><img src="/assets/portfolio/hotel-restaurant.jpg" width="1400" height="1867" loading="lazy" alt="Illustrative reference: dramatic restaurant interior with sculptural chandelier and warm timber"></figure><figure><img src="/assets/portfolio/hotel-glow.jpg" width="1400" height="2100" loading="lazy" alt="Illustrative reference: amber light diffused through fluted glass"></figure></div>
     <p class="pf-gallery-note">Reference photography is illustrative and does not depict a ZORAYA project, product or completed installation.</p>
   </div>
@@ -299,7 +332,7 @@ img{display:block;max-width:100%;height:auto}
 
 <section class="pf-cta" aria-labelledby="pf-cta-title">
   <div class="wrap pf-cta-grid">
-    <div><div class="eyebrow">Begin a conversation</div><h2 id="pf-cta-title">These are imagined spaces.<br><em>Yours is real.</em></h2><p>If you are planning a villa, palace or hotel project, we would be glad to hear what you have in mind. Tell us the location, approximate scope and target schedule, and we can explore the next steps together.</p></div>
+    <div><div class="eyebrow">Begin a conversation</div><h2 id="pf-cta-title">Less friction.<br><em>More certainty.</em></h2><p>Tell us what you are planning and where the pressure is — time, budget, quality or all three. We will show you how one coordinated furniture partner can make the next steps easier.</p></div>
     <div><div class="pf-cta-actions"><a class="pf-btn gold" href="/contact.html">Discuss your project ↗</a><a class="pf-btn dark-outline" href="/assets/portfolio/ZORAYA-Private-Worlds-Concept-Portfolio-2026.pdf" download>Download the portfolio · PDF ↗</a></div><p class="pf-cta-more">Prefer to see real work? <a href="/completed-projects.html">View our selected project experience ↗</a></p><p class="pf-cta-disclaimer">Private Worlds is an illustrative concept series created by ZORAYA GROUP. It is not a record of delivered projects. Reference photography does not depict ZORAYA work, products or completed installations.</p></div>
   </div>
 </section>
