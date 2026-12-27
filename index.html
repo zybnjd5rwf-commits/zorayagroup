@@ -23,191 +23,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site-polish.css">
+<link rel="stylesheet" href="/assets/home.css">
 <script src="/assets/site.js" defer></script>
-<style>
-:root{--cream:#f3efe6;--paper:#fbf9f4;--ink:#20211f;--muted:#625c53;--gold:#b4935b;--gold-heading:#94703a;--gold-label:#7a5a21;--gold-soft:#e5c995;--line:#d6cdbd;--night:#191a19}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%;height:auto}
-.wrap{width:min(1240px,91%);margin:auto}
-.eyebrow{color:var(--gold-label);font-size:11px;line-height:1.5;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
-.actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:13px 20px;border:1px solid var(--gold);font-size:11px;line-height:1.3;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:background-color .2s ease,color .2s ease,border-color .2s ease,transform .2s ease}
-.btn.primary{background:var(--gold);color:#181916}
-.btn.primary:hover{background:#c4a46e;transform:translateY(-2px)}
-.btn.secondary{background:transparent;color:var(--ink);border-color:#b6a98f}
-.btn.secondary:hover{background:var(--paper);border-color:var(--gold);transform:translateY(-2px)}
-.text-link{display:inline-flex;align-items:center;gap:7px;color:var(--gold-label);font-size:11px;font-weight:700;letter-spacing:.12em;line-height:1.5;text-transform:uppercase;padding:6px 0;border-bottom:1px solid rgba(122,90,33,.4)}
-.text-link:hover{color:var(--ink);border-color:var(--ink)}
-
-/* Hero */
-.home-hero{padding:clamp(50px,6.4vw,90px) 0 clamp(50px,6vw,84px);display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,.97fr);gap:clamp(34px,5vw,76px);align-items:center}
-.home-hero h1{font:500 clamp(48px,5.2vw,76px)/1.03 'Playfair Display',serif;letter-spacing:-.035em;margin:18px 0 22px;text-wrap:balance}
-.home-hero h1 em{color:var(--gold-heading);font-style:normal}
-.hero-lead{font-size:clamp(17px,1.45vw,20px);line-height:1.55;font-weight:500;max-width:580px;margin:0 0 14px}
-.hero-body{font-size:15.5px;line-height:1.78;color:var(--muted);max-width:580px;margin:0}
-.hero-copy .actions{margin-top:27px}
-.hero-note{font-size:11.5px;line-height:1.7;color:#6b6458;max-width:565px;margin:17px 0 0}
-.hero-media{margin:0;position:relative;overflow:hidden;background:#d8d0c2;box-shadow:0 26px 60px rgba(37,31,22,.12)}
-.hero-media img{width:100%;height:clamp(390px,40vw,525px);object-fit:cover;object-position:center}
-.hero-media figcaption{position:absolute;left:16px;bottom:16px;max-width:calc(100% - 32px);background:rgba(22,22,19,.84);color:#fff;padding:10px 13px;font-size:10px;line-height:1.5;letter-spacing:.12em;text-transform:uppercase}
-
-/* Capability strip */
-.trust{background:var(--night);color:#eee;padding:20px 0}
-.trust-inner{display:flex;justify-content:space-between;gap:16px 24px;flex-wrap:wrap;align-items:center}
-.trust strong{font:500 20px/1.3 'Playfair Display',serif;color:var(--gold-soft)}
-.trust span{font-size:10px;line-height:1.6;letter-spacing:.12em;text-transform:uppercase;color:#d6d1c7}
-
-/* Shared section headings */
-.home-section{padding:clamp(64px,7.6vw,104px) 0}
-.home-section.paper{background:var(--paper)}
-.home-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,420px);gap:28px 48px;align-items:end;margin-bottom:34px}
-.home-head h2,.services-intro h2,.projects-head h2,.partner-strip h2,.home-cta h2{font:500 clamp(34px,4.2vw,54px)/1.09 'Playfair Display',serif;letter-spacing:-.02em;margin:12px 0 0;text-wrap:balance}
-.home-head p,.projects-head p{font-size:14px;line-height:1.78;color:var(--muted);margin:0}
-
-/* Focus sectors */
-.focus-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.focus-card{position:relative;display:flex;flex-direction:column;min-height:375px;overflow:hidden;isolation:isolate;background:#2a261f;color:#fff}
-.focus-card img{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
-.focus-card:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(15,15,14,.2) 0%,rgba(15,15,14,.62) 48%,rgba(15,15,14,.96) 100%)}
-.focus-card:hover img{transform:scale(1.035)}
-.focus-body{position:relative;z-index:2;margin-top:auto;padding:23px 22px 22px}
-.focus-body small{display:block;font-size:10px;line-height:1.5;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-soft);font-weight:600;text-shadow:0 1px 8px rgba(0,0,0,.6)}
-.focus-body h3{font:500 clamp(24px,2.15vw,30px)/1.13 'Playfair Display',serif;margin:9px 0 8px}
-.focus-body p{font-size:13px;line-height:1.7;color:#ebe6de;margin:0}
-.focus-links{display:flex;flex-wrap:wrap;gap:4px 15px;margin-top:14px}
-.focus-links a{display:inline-flex;align-items:center;gap:5px;font-size:10px;line-height:1.5;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#fff;border-bottom:1px solid rgba(255,255,255,.45);padding:3px 0}
-.focus-links a:hover{color:var(--gold-soft);border-color:var(--gold-soft)}
-.image-note{font-size:11.5px;line-height:1.7;color:var(--muted);margin:16px 0 0}
-
-/* What we handle */
-.services-panel{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:clamp(38px,7vw,94px);align-items:start}
-.services-intro p{font-size:15.5px;line-height:1.82;color:var(--muted);margin:20px 0 0;max-width:480px}
-.services-intro .actions{margin-top:28px}
-.service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
-.service-item{padding:20px 0 21px;border-top:1px solid var(--line)}
-.service-item .num{display:block;font:600 10px/1.5 'DM Sans',sans-serif;letter-spacing:.16em;color:var(--gold-label);margin-bottom:7px}
-.service-item h3{font:500 24px/1.2 'Playfair Display',serif;margin:0 0 8px}
-.service-item p{font-size:13.5px;line-height:1.7;color:var(--muted);margin:0}
-.scope-note{margin-top:26px;padding:16px 19px;border-left:2px solid var(--gold);background:rgba(251,249,244,.7);font-size:12px;line-height:1.75;color:var(--muted)}
-.scope-note strong{color:var(--ink);font-weight:600}
-
-/* Project experience */
-.projects-head{display:flex;justify-content:space-between;align-items:end;gap:30px 48px;margin-bottom:32px}
-.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
-.project-card{display:flex;flex-direction:column;min-height:230px;padding:25px 25px 26px;background:var(--cream);border:1px solid var(--line);border-top:2px solid var(--gold)}
-.project-meta{font-size:10px;line-height:1.5;letter-spacing:.15em;text-transform:uppercase;color:var(--gold-label);font-weight:700}
-.project-card h3{font:500 28px/1.16 'Playfair Display',serif;margin:13px 0 14px}
-.project-card p{font-size:13px;line-height:1.75;color:var(--muted);margin:0}
-.scope-label{display:block;margin-bottom:4px;color:var(--ink);font-size:10px;line-height:1.7;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
-.projects-foot{margin-top:25px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-
-/* Independent specialist */
-.partner-strip{background:#ece4d6;padding:clamp(36px,4.4vw,58px) 0}
-.partner-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(300px,.95fr);gap:clamp(30px,6vw,84px);align-items:center}
-.partner-strip h2{font-size:clamp(30px,3.3vw,42px);margin-top:10px}
-.partner-strip .partner-intro{font-size:14px;line-height:1.8;color:#544f46;max-width:550px;margin:15px 0 0}
-.partner-card{border-left:2px solid #b4935b;padding:5px 0 5px 25px}
-.partner-card .partner-label{display:block;font-size:10px;line-height:1.5;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-label);font-weight:700}
-.partner-card h3{font:500 clamp(23px,2.3vw,29px)/1.2 'Playfair Display',serif;margin:6px 0 7px}
-.partner-card p{font-size:13px;line-height:1.72;color:#544f46;margin:0}
-.partner-card .partner-note{font-size:11px;line-height:1.65;margin-top:7px;color:#655d51}
-
-/* Closing call to action */
-.home-cta{background:var(--night);color:#fff;padding:clamp(64px,7.4vw,94px) 0}
-.cta-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(300px,.92fr);gap:36px 70px;align-items:center}
-.home-cta .eyebrow{color:var(--gold-soft)}
-.home-cta h2{margin:12px 0 15px;color:#fff}
-.home-cta p{font-size:15px;line-height:1.78;color:#d5d0c6;max-width:580px;margin:0}
-.cta-panel .actions{justify-content:flex-start}
-.cta-panel .btn.primary{background:var(--gold);color:#181916}
-.cta-panel .btn.primary:hover{background:#c4a46e}
-.cta-panel .btn.secondary{color:#fff;border-color:#8b7e68}
-.cta-panel .btn.secondary:hover{background:rgba(255,255,255,.07);border-color:var(--gold-soft)}
-.cta-contact{font-size:12px;line-height:1.9;color:#bdb8af;margin:17px 0 0}
-.cta-contact a{color:#f0ede6;border-bottom:1px solid rgba(255,255,255,.32);padding-bottom:2px}
-.cta-contact a:hover{color:var(--gold-soft);border-color:var(--gold-soft)}
-.cta-contact a[href^="tel"]{white-space:nowrap}
-.home-footer{background:#111211;color:#aaa;padding:22px 0;font-size:10.5px;line-height:1.8}
-.home-footer .foot{display:flex;justify-content:space-between;gap:16px 24px;flex-wrap:wrap}
-.home-footer strong{color:#eee;letter-spacing:.16em}
-.home-footer a:hover{color:#fff}
-
-/* Private Worlds — concept portfolio feature */
-.concept-band{background:#072B27;color:#fff;overflow:hidden;padding:clamp(58px,6.4vw,84px) 0}
-.concept-band-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(34px,6vw,82px);align-items:center}
-.concept-band .eyebrow{color:var(--gold-soft)}
-.concept-band h2{font:500 clamp(34px,4.2vw,52px)/1.09 'Playfair Display',serif;letter-spacing:-.02em;margin:12px 0 15px;text-wrap:balance}
-.concept-band h2 em{color:var(--gold-soft);font-weight:500}
-.concept-band p{font-size:14.5px;line-height:1.82;color:#C9DBD3;max-width:555px;margin:0}
-.concept-band .actions{margin-top:24px}
-.concept-band .btn.primary{background:var(--gold);color:#181916}
-.concept-band .btn.primary:hover{background:#c4a46e}
-.concept-band .concept-note{font-size:10.5px;line-height:1.65;letter-spacing:.08em;text-transform:uppercase;color:#AFC5BB;margin:17px 0 0}
-.concept-triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:start}
-.concept-triptych figure{position:relative;margin:0;overflow:hidden;background:#2a261f}
-.concept-triptych figure:nth-child(1){margin-top:22px}
-.concept-triptych figure:nth-child(3){margin-top:35px}
-.concept-triptych img{width:100%;height:clamp(190px,21vw,285px);object-fit:cover;transition:transform .65s cubic-bezier(.2,.6,.2,1)}
-.concept-triptych figure:hover img{transform:scale(1.04)}
-.concept-triptych figcaption{position:absolute;left:11px;bottom:10px;padding:5px 7px;background:rgba(20,20,17,.8);color:#f4eee5;font-size:8.5px;line-height:1.4;letter-spacing:.13em;text-transform:uppercase;font-weight:700}
-
-@media(max-width:1080px){
- .focus-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
- .focus-card{min-height:320px}
-}
-@media(max-width:900px){
- .home-hero{grid-template-columns:minmax(0,1fr);gap:34px;padding-top:46px;padding-bottom:50px}
- .hero-media img{height:clamp(280px,52vw,440px)}
- .home-head{grid-template-columns:1fr;align-items:start;gap:15px}
- .home-head p{max-width:610px}
- .services-panel{grid-template-columns:1fr;gap:22px}
- .services-intro p{max-width:620px}
- .projects-head{display:block}
- .projects-head p{max-width:560px;margin-top:14px}
- .project-grid{grid-template-columns:1fr}
- .project-card{min-height:0}
- .partner-grid{grid-template-columns:1fr;gap:26px}
- .cta-grid{grid-template-columns:1fr;gap:28px}
- .concept-band-grid{grid-template-columns:1fr;gap:29px}
- .concept-triptych{max-width:590px}
- .concept-triptych img{height:clamp(190px,31vw,270px)}
-}
-@media(max-width:600px){
- .wrap{width:calc(100% - 32px)}
- .home-hero h1{font-size:clamp(41px,12.2vw,54px)}
- .hero-lead{font-size:17px}
- .hero-body{font-size:15px}
- .focus-grid{grid-template-columns:1fr;gap:10px}
- .focus-card{min-height:260px}
- .focus-body{padding:20px 20px 19px}
- .image-note{font-size:11px}
- .service-grid{grid-template-columns:1fr;gap:0}
- .service-item{padding:17px 0 18px}
- .trust{padding:18px 0}
- .trust-inner{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}
- .trust strong{grid-column:1/-1;font-size:19px;margin-bottom:3px}
- .trust span{font-size:9.5px}
- .project-card{padding:22px 21px}
- .project-card h3{font-size:26px}
- .partner-card{padding-left:20px}
- .actions .btn{flex:1 1 auto}
- .concept-triptych{gap:7px}
- .concept-triptych figure:nth-child(1){margin-top:12px}
- .concept-triptych figure:nth-child(3){margin-top:19px}
- .concept-triptych img{height:165px}
- .concept-triptych figcaption{left:6px;bottom:6px;padding:4px 5px;font-size:7.5px;letter-spacing:.09em}
- .home-footer .foot{display:block}
- .home-footer .foot>div+div{margin-top:9px}
-}
-@media(prefers-reduced-motion:reduce){
- *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
-}
-</style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"ZORAYA GROUP LIMITED","url":"https://www.zorayagroup.com/","logo":"https://www.zorayagroup.com/","email":"Ben@zorayagroup.com","telephone":"+852 5575 4850","identifier":{"@type":"PropertyValue","propertyID":"Hong Kong Business Registration Number","value":"73850995"},"description":"International furniture sourcing, custom manufacturing coordination, quality inspection and project furnishing solutions for hospitality, residential and commercial projects."}
 </script>
@@ -233,136 +52,122 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N96RNKFJ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
-<header class="wrap top site-header"><a class="logo" href="/" aria-label="ZORAYA Group home"><img src="/assets/zoraya-wordmark.svg" alt="ZORAYA Group"></a><nav aria-label="Primary navigation"><a href="/" aria-current="page">Home</a><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/industries.html">Industries</a><a href="/completed-projects.html">Projects</a><a href="/portfolio.html">Portfolio</a><a href="/quality-assurance.html">Quality</a><a href="/blog">Insights</a><a class="navbtn" href="/contact.html">Discuss a Project</a></nav></header>
-<main>
-<section class="wrap home-hero">
-  <div class="hero-copy">
-    <div class="eyebrow">Project furniture · UAE &amp; Qatar</div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top site-header"><a class="logo" href="/" aria-label="ZORAYA Group home"><img src="/assets/zoraya-wordmark.svg" alt="ZORAYA Group"></a><nav aria-label="Primary navigation"><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/completed-projects.html">Projects</a><a href="/portfolio.html">Portfolio</a><a href="/blog">Insights</a><a class="navbtn" href="/contact.html">Discuss a project</a></nav></header>
+<main id="main">
+<section class="h-hero dark">
+  <div class="h-hero-copy">
+    <p class="h-eyebrow">Project furniture · UAE &amp; Qatar</p>
     <h1>Your complete <em>project furnishing</em> partner.</h1>
-    <p class="hero-lead">Furniture sourcing, custom production coordination, door-to-door delivery and installation for hotel, apartment and residential projects across the UAE and Qatar.</p>
-    <p class="hero-body">Share one brief. ZORAYA helps plan the package, source suitable products, follow quality through production and coordinate delivery to your project — with one direct point of contact throughout.</p>
-    <div class="actions"><a class="btn primary" href="/contact.html">Discuss your project ↗</a><a class="btn secondary" href="/services.html">Explore our services</a></div>
-    <p class="hero-note">Door-to-door delivery and installation form part of our offering, with specialist teams appointed where required. Other specialist services are agreed in writing.</p>
+    <p class="h-text">Furniture sourcing, custom production coordination, door-to-door delivery and installation for hotel, apartment and residential projects across the UAE and Qatar.</p>
+    <div class="h-actions"><a class="h-btn" href="/contact.html">Discuss your project</a><a class="h-btn ghost" href="#concepts">See our design concepts</a></div>
   </div>
-  <figure class="hero-media">
-    <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" width="900" height="600" fetchpriority="high" alt="Illustrative reference: a contemporary hotel bedroom">
-    <figcaption>Illustrative reference · Not a ZORAYA project photograph</figcaption>
+  <figure>
+    <img src="/assets/concepts/maison-verte-living-1600.jpg" srcset="/assets/concepts/maison-verte-living-800.jpg 800w, /assets/concepts/maison-verte-living-1600.jpg 1600w" sizes="(max-width:860px) 100vw, 55vw" width="1600" height="1224" fetchpriority="high" alt="Maison Verte concept: living room with a curved green velvet sofa, marble and brass coffee table and white panelled walls">
+    <figcaption class="h-tag"><b>Maison Verte</b>ZORAYA design concept</figcaption>
   </figure>
 </section>
-<section class="trust" aria-label="Our core capabilities"><div class="wrap trust-inner"><strong>From sourcing to installation</strong><span>China sourcing</span><span>Custom production</span><span>Quality follow-up</span><span>Door-to-door delivery</span><span>Installation</span></div></section>
 
-<section class="home-section paper" id="sectors">
+<section class="h-section paper" id="concepts">
   <div class="wrap">
-    <div class="home-head"><div><div class="eyebrow">Where we help</div><h2>One furnishing partner.<br>Four kinds of project.</h2></div><p>We shape the furniture supply scope around the rooms, quantities and delivery schedule — from a single residence to a complete apartment building.</p></div>
-    <div class="focus-grid">
-      <article class="focus-card">
-        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&amp;fit=crop&amp;w=800&amp;q=80" width="800" height="600" alt="Illustrative reference: contemporary apartment living space">
-        <div class="focus-body"><small>01 / Multi-unit residential</small><h3>Apartment building furniture</h3><p>Furniture for units, floors and shared amenities — a consistent package supplied and delivered in phases around your schedule.</p><div class="focus-links"><a href="/apartment-projects.html">Explore apartment projects ↗</a></div></div>
-      </article>
-      <article class="focus-card">
-        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&amp;fit=crop&amp;w=800&amp;q=80" width="800" height="600" alt="Illustrative reference: classic hotel guest bedroom">
-        <div class="focus-body"><small>02 / Hospitality</small><h3>Hotels &amp; resorts</h3><p>Guest rooms, suites, lobbies, restaurants and leisure spaces, coordinated around the guest experience and your schedule.</p><div class="focus-links"><a href="/hotels.html">Hotels ↗</a><a href="/resorts.html">Resorts ↗</a></div></div>
-      </article>
-      <article class="focus-card">
-        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&amp;fit=crop&amp;w=800&amp;q=80" width="800" height="600" alt="Illustrative reference: elegant neutral living room">
-        <div class="focus-body"><small>03 / Private estates</small><h3>Palaces &amp; villas</h3><p>Bespoke furniture sourcing and coordinated packages for palaces, luxury villas and private residences.</p><div class="focus-links"><a href="/palaces.html">Palaces ↗</a><a href="/villas.html">Villas ↗</a></div></div>
-      </article>
-      <article class="focus-card">
-        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=800&amp;q=80" width="800" height="600" alt="Illustrative reference: contemporary glass-partitioned office">
-        <div class="focus-body"><small>04 / Corporate</small><h3>Offices &amp; workplaces</h3><p>Executive offices, boardrooms, reception areas and modern workplaces, furnished to suit the way your team works.</p><div class="focus-links"><a href="/office-projects.html">Office projects ↗</a></div></div>
-      </article>
-    </div>
-    <p class="image-note">Reference photography is illustrative and does not represent completed ZORAYA projects.</p>
-  </div>
-</section>
+    <div class="h-head"><h2 class="h-title">Two apartments, <em>furnished down to the last lamp.</em></h2><p class="h-text">Every room planned as one package, from the sofa to the wardrobe lighting. Use them as a starting point for your own building or home.</p></div>
 
-<section class="home-section" id="capabilities">
-  <div class="wrap services-panel">
-    <div class="services-intro"><div class="eyebrow">What we handle</div><h2>One brief. One point of contact. Fewer moving parts.</h2><p>You do not need to chase dozens of factories yourself. Tell us what you are furnishing, the location, quantities, preferred style, budget and target handover date. We help turn that into a clear sourcing and supply plan.</p><div class="actions"><a class="text-link" href="/services.html">Explore our services ↗</a><a class="text-link" href="/quality-assurance.html">See our quality process ↗</a></div></div>
-    <div>
-      <div class="service-grid">
-        <article class="service-item"><span class="num">01</span><h3>Source &amp; specify</h3><p>Match products, finishes and manufacturers to your brief, budget and approved specification.</p></article>
-        <article class="service-item"><span class="num">02</span><h3>Make &amp; inspect</h3><p>Coordinate custom production, samples and agreed quality checks before goods leave the factory.</p></article>
-        <article class="service-item"><span class="num">03</span><h3>Door-to-door delivery</h3><p>Plan packing, container loading, export and delivery to your nominated project address.</p></article>
-        <article class="service-item"><span class="num">04</span><h3>Installation &amp; handover</h3><p>Coordinate delivery and furniture installation with your site team and appointed local providers where included.</p></article>
+    <article class="h-concept">
+      <div class="h-shots">
+        <img src="/assets/concepts/maison-verte-dining-1600.jpg" srcset="/assets/concepts/maison-verte-dining-800.jpg 800w, /assets/concepts/maison-verte-dining-1600.jpg 1600w" sizes="(max-width:860px) 92vw, 740px" width="1600" height="1224" loading="lazy" alt="Maison Verte concept: marble dining table with green velvet chairs under a brass pendant">
+        <img src="/assets/concepts/maison-verte-bedroom-800.jpg" width="800" height="612" loading="lazy" alt="Maison Verte concept: bedroom with an arched green velvet headboard and marble side tables">
+        <img src="/assets/concepts/maison-verte-kitchen-800.jpg" width="800" height="612" loading="lazy" alt="Maison Verte concept: sage green kitchen with a marble island and brass pendants">
       </div>
-      <p class="scope-note"><strong>Our role, stated plainly:</strong> ZORAYA leads furniture sourcing, supply coordination, door-to-door delivery and installation arrangements. Design, fit-out, freight, customs and specialist installation are delivered with independent providers according to the agreed project scope.</p>
-    </div>
+      <div>
+        <h3>Maison Verte</h3>
+        <p class="size">One-bedroom apartment</p>
+        <p class="h-text">Parisian panelling, green velvet and brushed brass. Light, classical and quietly generous.</p>
+        <ul><li><b>Living</b><span>Curved velvet sofa, bouclé armchairs</span></li><li><b>Dining</b><span>Marble table, velvet chairs</span></li><li><b>Bedroom</b><span>Velvet headboard, marble side tables</span></li><li><b>Kitchen</b><span>Sage cabinets, marble island</span></li></ul>
+        <p class="h-note">ZORAYA design concept, not a completed project.</p>
+      </div>
+    </article>
+
+    <article class="h-concept flip">
+      <div class="h-shots">
+        <img src="/assets/concepts/midnight-residence-living-1600.jpg" srcset="/assets/concepts/midnight-residence-living-800.jpg 800w, /assets/concepts/midnight-residence-living-1600.jpg 1600w" sizes="(max-width:860px) 92vw, 740px" width="1600" height="1224" loading="lazy" alt="The Midnight Residence concept: living room with a navy velvet sofa and grey marble coffee table">
+        <img src="/assets/concepts/midnight-residence-dining-800.jpg" width="800" height="612" loading="lazy" alt="The Midnight Residence concept: marble dining table with navy leather chairs and glass pendants">
+        <img src="/assets/concepts/midnight-residence-bedroom-800.jpg" width="800" height="612" loading="lazy" alt="The Midnight Residence concept: main bedroom with navy velvet wall panels and bronze pendant lights">
+      </div>
+      <div>
+        <h3>The Midnight Residence</h3>
+        <p class="size">Two-bedroom apartment</p>
+        <p class="h-text">Navy velvet, grey marble and warm bronze. Made for evenings and low, golden light.</p>
+        <ul><li><b>Living</b><span>Velvet sofa, swivel armchairs</span></li><li><b>Dining</b><span>Marble table, leather chairs</span></li><li><b>Bedroom</b><span>Velvet wall panels, upholstered bed</span></li><li><b>Kitchen</b><span>Navy cabinets, marble worktops</span></li></ul>
+        <p class="h-note">ZORAYA design concept, not a completed project.</p>
+      </div>
+    </article>
   </div>
 </section>
 
-<section class="zp-standard" aria-labelledby="standard-title">
+<section class="h-section dark" id="project-experience">
   <div class="wrap">
-    <div class="zp-standard-head">
-      <div><div class="eyebrow">The ZORAYA standard</div><h2 id="standard-title">Less to manage. <em>More to enjoy.</em></h2></div>
-      <p>You should spend your time on the decisions that matter — not on chasing suppliers. One point of contact keeps sourcing, quality, delivery and installation moving together.</p>
+    <div class="h-head"><h2 class="h-title">Project experience <em>in Dubai.</em></h2><p class="h-text">Joint projects, with ZORAYA’s agreed scope stated clearly for each one.</p></div>
+    <div class="h-projects">
+      <article class="h-project"><p class="place">Dubai · Joint project</p><h3>Luxury Palace Project</h3><p><strong>Agreed involvement:</strong> loose furniture, kitchen and wardrobe packages, artwork, lighting and curtains.</p></article>
+      <article class="h-project"><p class="place">Dubai Hills · Joint project</p><h3>Dubai Hills Villa</h3><p><strong>Agreed involvement:</strong> loose furniture, kitchen and wardrobe packages, with installation coordinated within the agreed scope.</p></article>
+      <article class="h-project"><p class="place">Palm Jumeirah · Joint project</p><h3>Palm Jumeirah Majlis</h3><p><strong>Collaboration:</strong> Majlis furnishing and interior concept collaboration with an independent project partner.</p></article>
     </div>
-    <div class="zp-standard-grid">
-      <article class="zp-standard-item">
-        <span class="num">01</span>
-        <h3>A single point of contact</h3>
-        <p>Founder-led attention, with direct access to the person coordinating your brief, suppliers and progress.</p>
-      </article>
-      <article class="zp-standard-item">
-        <span class="num">02</span>
-        <h3>Time, respected.</h3>
-        <p>Fewer handoffs, clear approval paths and progress followed through — so your team stays focused on the decisions only you can make.</p>
-      </article>
-      <article class="zp-standard-item">
-        <span class="num">03</span>
-        <h3>Money, protected.</h3>
-        <p>Considered sourcing, clear specifications and early problem detection help protect the budget and reduce avoidable cost.</p>
-      </article>
-      <article class="zp-standard-item">
-        <span class="num">04</span>
-        <h3>From factory to finished room</h3>
-        <p>Door-to-door delivery and installation arrangements, coordinated around your site readiness and appointed specialist teams.</p>
-      </article>
-    </div>
-    <p class="zp-standard-foot">Beautiful spaces. Beautifully delivered. <a href="/about.html#at-a-glance">More about the way we work ↗</a></p>
+    <div class="h-foot"><p class="h-note">These are joint project examples. Client names and project photography are not shown here.</p><a class="h-link" href="/completed-projects.html">Read the full project scope</a></div>
   </div>
 </section>
 
-<section class="home-section paper" id="project-experience">
+<section class="h-section" id="sectors">
   <div class="wrap">
-    <div class="projects-head"><div><div class="eyebrow">Selected project experience</div><h2>Project work, stated plainly.</h2></div><p>A snapshot of joint project involvement in Dubai, with ZORAYA’s agreed scope and the collaborative nature of each project stated clearly.</p></div>
-    <div class="project-grid">
-      <article class="project-card"><div class="project-meta">Dubai · Joint project</div><h3>Luxury Palace Project</h3><p><span class="scope-label">Agreed involvement</span>Loose furniture, kitchen and wardrobe packages, artwork, lighting and curtains.</p></article>
-      <article class="project-card"><div class="project-meta">Dubai Hills · Joint project</div><h3>Dubai Hills Villa</h3><p><span class="scope-label">Agreed involvement</span>Loose furniture, kitchen and wardrobe packages, with installation coordinated within the agreed scope.</p></article>
-      <article class="project-card"><div class="project-meta">Palm Jumeirah · Joint project</div><h3>Palm Jumeirah Majlis</h3><p><span class="scope-label">Collaboration</span>Majlis furnishing and interior concept collaboration with an independent project partner.</p></article>
+    <div class="h-head"><h2 class="h-title">One furnishing partner. <em>Four kinds of project.</em></h2><p class="h-text">We shape the furniture supply scope around the rooms, quantities and delivery schedule, from a single residence to a complete apartment building.</p></div>
+    <div class="h-sectors">
+      <article class="h-sector"><img src="/assets/concepts/midnight-residence-bathroom-800.jpg" width="800" height="612" loading="lazy" alt="The Midnight Residence concept: marble bathroom with a freestanding bath"><h3>Apartment building furniture</h3><p>Furniture for units, floors and shared amenities, supplied and delivered in phases around your schedule.</p><div><a class="h-link" href="/apartment-projects.html">Apartments</a></div></article>
+      <article class="h-sector"><img src="/assets/portfolio/hotel-suite.jpg" width="1400" height="933" loading="lazy" alt="Illustrative reference: warm boutique hotel suite"><h3>Hotels &amp; resorts</h3><p>Guest rooms, suites, lobbies, restaurants and leisure spaces, coordinated around the guest experience.</p><div><a class="h-link" href="/hotels.html">Hotels</a><a class="h-link" href="/resorts.html">Resorts</a></div></article>
+      <article class="h-sector"><img src="/assets/portfolio/palace-hall.jpg" loading="lazy" alt="Illustrative reference: ornate palace hall"><h3>Palaces &amp; villas</h3><p>Bespoke furniture sourcing and coordinated packages for palaces, luxury villas and private residences.</p><div><a class="h-link" href="/palaces.html">Palaces</a><a class="h-link" href="/villas.html">Villas</a></div></article>
+      <article class="h-sector"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=800&amp;q=80" width="800" height="600" loading="lazy" alt="Illustrative reference: contemporary glass-partitioned office"><h3>Offices &amp; workplaces</h3><p>Executive offices, boardrooms, reception areas and workplaces, furnished to suit the way your team works.</p><div><a class="h-link" href="/office-projects.html">Offices</a></div></article>
     </div>
-    <div class="projects-foot"><span class="image-note" style="margin:0;max-width:680px">These are joint project examples. Client names and project photography are not shown here.</span><a class="text-link" href="/completed-projects.html">Read the full project scope ↗</a></div>
+    <p class="h-note">Images are illustrative and do not represent completed ZORAYA projects.</p>
   </div>
 </section>
 
-<section class="concept-band" aria-labelledby="concept-band-title">
-  <div class="wrap concept-band-grid">
-    <div><div class="eyebrow">Zoraya Private Client · Concept Series Volume 01</div><h2 id="concept-band-title">Beautiful spaces. <em>Beautifully delivered.</em></h2><p>Private Worlds pairs three exceptional concepts with the private client service behind them — considered sourcing, door-to-door delivery, installation and one discreet point of contact.</p><div class="actions"><a class="btn primary" href="/portfolio.html">Explore Private Worlds ↗</a></div><p class="concept-note">Concept studies only · Not delivered projects</p></div>
-    <div class="concept-triptych" aria-label="Private Worlds concept preview"><figure><img src="/assets/portfolio/villa-open.jpg" width="1400" height="952" alt="Illustrative concept reference: contemporary villa living space"><figcaption>01 · Villa</figcaption></figure><figure><img src="/assets/portfolio/palace-salon.jpg" width="1400" height="2100" alt="Illustrative concept reference: ornate palace salon"><figcaption>02 · Palace</figcaption></figure><figure><img src="/assets/portfolio/hotel-suite.jpg" width="1400" height="933" alt="Illustrative concept reference: warm boutique hotel suite"><figcaption>03 · Hotel</figcaption></figure></div>
+<section class="h-section paper" id="capabilities">
+  <div class="wrap">
+    <div class="h-head"><h2 class="h-title">One brief. One point of contact. <em>Fewer moving parts.</em></h2><p class="h-text">Tell us what you are furnishing, the location, quantities, preferred style, budget and target handover date. We help turn that into a clear sourcing and supply plan.</p></div>
+    <ol class="h-steps">
+      <li><h3>Source &amp; specify</h3><p>Match products, finishes and manufacturers to your brief, budget and approved specification.</p></li>
+      <li><h3>Make &amp; inspect</h3><p>Coordinate custom production, samples and agreed quality checks before goods leave the factory.</p></li>
+      <li><h3>Door-to-door delivery</h3><p>Plan packing, container loading, export and delivery to your nominated project address.</p></li>
+      <li><h3>Installation &amp; handover</h3><p>Coordinate delivery and furniture installation with your site team and appointed local providers where included.</p></li>
+    </ol>
+    <div class="h-role">
+      <div><h3>Our role, stated plainly</h3><p>ZORAYA leads furniture sourcing, supply coordination, door-to-door delivery and installation arrangements. Design, fit-out, freight, customs and specialist installation are delivered with independent providers according to the agreed project scope.</p></div>
+      <div id="partners"><h3>Independent specialist partner: MD Interior Design &amp; Trading</h3><p>Hotel and luxury residential interior design and fit-out, plus office fit-out. Each company operates independently. MD is not owned by or part of ZORAYA Group, and responsibilities are agreed separately for each project.</p></div>
+    </div>
+    <div class="h-foot"><a class="h-link" href="/services.html">Explore our services</a><a class="h-link" href="/quality-assurance.html">See our quality process</a></div>
   </div>
 </section>
 
-<section class="partner-strip" id="partners">
-  <div class="wrap partner-grid">
-    <div><div class="eyebrow">Specialist network</div><h2>Specialist expertise, when your brief needs it.</h2><p class="partner-intro">ZORAYA leads furniture sourcing and supply. Where a project also requires interior design or fit-out, we can coordinate access to independent specialists under a separately agreed scope.</p></div>
-    <div class="partner-card"><span class="partner-label">Independent specialist service partner</span><h3>MD Interior Design &amp; Trading</h3><p>Hotel and luxury residential interior design and fit-out, plus office fit-out.</p><p class="partner-note">Each company operates independently. MD is not owned by or part of ZORAYA Group, and responsibilities are agreed separately for each project.</p></div>
+<section class="h-section">
+  <div class="wrap h-more">
+    <article class="h-panel"><img src="/assets/portfolio/villa-open.jpg" width="1400" height="952" loading="lazy" alt="Illustrative concept reference: contemporary villa living space"><div><h2>Private Worlds</h2><p>Three concept studies for a villa, a palace and a boutique hotel, with the private client service behind them.</p><p class="h-note" style="margin-top:0">Concept studies only, not delivered projects.</p><a class="h-link" href="/portfolio.html">Explore Private Worlds</a></div></article>
+    <article class="h-panel"><img src="/assets/concepts/maison-verte-wardrobe-800.jpg" width="800" height="612" loading="lazy" alt="Maison Verte concept: brass-framed wardrobe with a round green velvet ottoman"><div><h2>Company profile 2026</h2><p>Our company overview, services, process, quality approach, concept studies and contact details in one document.</p><p class="h-note" style="margin-top:0">PDF, 24 pages.</p><a class="h-link" href="/assets/company-profile/ZORAYA-Company-Profile-2026.pdf" download>Download the company profile</a></div></article>
   </div>
 </section>
 
-<section class="zp-download" aria-labelledby="profile-download-title">
-  <div class="wrap zp-download-inner">
-    <div><div class="eyebrow">Company Profile · 2026</div><h2 id="profile-download-title">A complete view of <em>how we work.</em></h2><p>Our 24-page company profile brings together the company overview, services, process, quality approach, Private Worlds concept studies and contact details in one document.</p></div>
-    <div class="zp-download-actions"><a class="zp-download-btn" href="/assets/company-profile/ZORAYA-Company-Profile-2026.pdf" download>Download company profile · PDF ↓</a><span class="zp-file-meta">A4 portrait · 24 pages · PDF</span></div>
-  </div>
-</section>
-
-<section class="home-cta" id="contact">
-  <div class="wrap cta-grid">
-    <div><div class="eyebrow">Start a conversation</div><h2>Tell us what you’re furnishing.</h2><p>Share your project type, location, approximate quantities and target handover date. We’ll review the brief and come back with clear next steps.</p></div>
-    <div class="cta-panel"><div class="actions"><a class="btn primary" href="/contact.html">Discuss your project ↗</a><a class="btn secondary" href="https://wa.me/85255754850?text=Hello%20ZORAYA%20GROUP%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">WhatsApp us ↗</a></div><p class="cta-contact">Prefer to write directly? <a href="mailto:Ben@zorayagroup.com">Ben@zorayagroup.com</a> · <a href="tel:+85255754850">+852 5575 4850</a></p></div>
+<section class="h-section dark" id="contact">
+  <div class="wrap h-cta">
+    <div><h2 class="h-title" style="margin-top:0">Tell us what you’re furnishing.</h2><p class="h-text">Share your project type, location, approximate quantities and target handover date. We’ll review the brief and come back with clear next steps.</p></div>
+    <div><div class="h-actions"><a class="h-btn" href="/contact.html">Discuss your project</a><a class="h-btn ghost" href="https://wa.me/85255754850?text=Hello%20ZORAYA%20GROUP%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">WhatsApp us</a></div><p class="h-direct"><a href="mailto:Ben@zorayagroup.com">Ben@zorayagroup.com</a><a href="tel:+85255754850">+852 5575 4850</a></p></div>
   </div>
 </section>
 </main>
-<footer class="home-footer"><div class="wrap foot"><div><strong>ZORAYA GROUP LIMITED</strong><br>Registered in Hong Kong · International Project Furnishing</div><div>Operating base: UAE · Project coverage: UAE &amp; Qatar · © 2026 ZORAYA GROUP</div></div></footer>
+<footer class="h-footer"><div class="wrap">
+  <div class="h-footer-links">
+    <div><strong>ZORAYA GROUP LIMITED</strong><br>Registered in Hong Kong<br>Operating base: UAE<br>Project coverage: UAE &amp; Qatar<br><a href="mailto:Ben@zorayagroup.com">Ben@zorayagroup.com</a><br><a href="https://wa.me/85255754850">WhatsApp +852 5575 4850</a></div>
+    <div><b>Company</b><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/quality-assurance.html">Quality</a><a href="/contact.html">Contact</a></div>
+    <div><b>Work</b><a href="/completed-projects.html">Projects</a><a href="/portfolio.html">Portfolio</a><a href="/blog">Insights</a></div>
+    <div><b>Sectors</b><a href="/industries.html">All industries</a><a href="/apartment-projects.html">Apartments</a><a href="/hotels.html">Hotels</a><a href="/villas.html">Villas</a></div>
+  </div>
+  <div class="h-legal"><span>International Project Furnishing · © 2026 ZORAYA GROUP</span><div class="h-social">Follow us: <a href="https://www.linkedin.com/company/zoraya-group/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.youtube.com/@zorayagroup" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.facebook.com/zorayagroupuae/" target="_blank" rel="noopener noreferrer">Facebook</a></div></div>
+</div></footer>
 </body>
 </html>
