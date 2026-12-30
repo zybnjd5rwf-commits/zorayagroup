@@ -47,3 +47,13 @@
   if (desktop.addEventListener) desktop.addEventListener("change", handleBreakpoint);
   else if (desktop.addListener) desktop.addListener(handleBreakpoint);
 })();
+
+/* Metricool web analytics */
+(function () {
+  var script = document.createElement("script");
+  script.src = "https://tracker.metricool.com/resources/be.js";
+  script.onload = function () {
+    if (window.beTracker) window.beTracker.t({ hash: "a482221d24828aa47d3b994bd7c215af" });
+  };
+  document.head.appendChild(script);
+})();
